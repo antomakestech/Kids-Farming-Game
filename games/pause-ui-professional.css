@@ -1,0 +1,137 @@
+/* Professional pause dialogs for eligible games. Game 08 is intentionally excluded. */
+body.word-mode .word-experience .word-pause-card,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card {
+  width:min(360px,calc(100vw - 32px))!important;
+  box-sizing:border-box!important;
+  padding:25px 24px 22px!important;
+  border:3px solid rgba(255,255,255,.96)!important;
+  border-radius:28px!important;
+  background:linear-gradient(155deg,#ffffff 0%,#f6fff0 52%,#fff8e8 100%)!important;
+  box-shadow:inset 0 1px 0 #fff,0 7px 0 #176d38,0 20px 48px rgba(10,28,22,.38)!important;
+}
+
+body.word-mode .word-experience .word-pause-icon,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-icon {
+  width:66px!important;
+  height:66px!important;
+  margin:-2px auto 10px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:9px!important;
+  border:3px solid #fff!important;
+  border-radius:50%!important;
+  background:linear-gradient(145deg,#54d77a 0%,#20a94f 58%,#117435 100%)!important;
+  box-shadow:inset 0 4px 0 rgba(255,255,255,.55),0 5px 0 #0c5c2a,0 10px 20px rgba(16,91,46,.24)!important;
+}
+
+body.word-mode .word-experience .word-pause-icon i,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-icon i {
+  display:block!important;
+  width:8px!important;
+  height:26px!important;
+  border-radius:5px!important;
+  background:#fff!important;
+  box-shadow:inset 0 -3px 0 rgba(8,89,40,.18),0 2px 3px rgba(0,0,0,.16)!important;
+}
+
+body.word-mode .word-experience .word-pause-card h2,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card h2 {
+  margin:13px 0 5px!important;
+  color:#176f37!important;
+  font-size:clamp(29px,6vw,34px)!important;
+  line-height:1!important;
+  letter-spacing:-.5px!important;
+  text-shadow:0 2px 0 #fff!important;
+}
+
+body.word-mode .word-experience .word-pause-card p,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card p {
+  margin:0 0 17px!important;
+  color:#3e6e4c!important;
+  font-size:15px!important;
+  font-weight:800!important;
+}
+
+body.word-mode .word-experience .word-pause-card button,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card button {
+  width:100%!important;
+  min-height:54px!important;
+  margin:10px 0 0!important;
+  padding:8px 18px!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:12px!important;
+  border:3px solid #fff!important;
+  border-radius:18px!important;
+  font:900 17px/1 "Trebuchet MS",Arial,sans-serif!important;
+  letter-spacing:.1px!important;
+  cursor:pointer!important;
+  transition:transform .15s ease,filter .15s ease!important;
+}
+
+body.word-mode .word-experience .word-pause-card button b,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card button b {
+  font:inherit!important;
+}
+
+body.word-mode .word-experience .word-pause-card [data-word-action="resume"],
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-resume {
+  color:#fff!important;
+  background:linear-gradient(180deg,#62dc67 0%,#25ad46 58%,#168235 100%)!important;
+  box-shadow:inset 0 4px 0 rgba(255,255,255,.48),0 5px 0 #0d6729,0 9px 18px rgba(18,102,43,.22)!important;
+  text-shadow:0 2px 0 rgba(8,91,35,.7)!important;
+}
+
+body.word-mode .word-experience .word-pause-card [data-word-action="pause-home"],
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-home {
+  color:#176095!important;
+  background:linear-gradient(180deg,#f8fdff 0%,#d9f3ff 58%,#b9e5fb 100%)!important;
+  box-shadow:inset 0 3px 0 #fff,0 4px 0 #278ac1,0 8px 15px rgba(25,105,151,.18)!important;
+  text-shadow:none!important;
+}
+
+.word-resume-icon,.pl-resume-icon {
+  width:0!important;
+  height:0!important;
+  border-top:9px solid transparent!important;
+  border-bottom:9px solid transparent!important;
+  border-left:14px solid #fff!important;
+  filter:drop-shadow(0 2px 1px rgba(0,0,0,.2))!important;
+}
+
+.word-menu-icon,.pl-menu-icon {
+  width:21px!important;
+  height:21px!important;
+  flex:0 0 21px!important;
+  margin:0!important;
+  overflow:visible!important;
+  fill:#278fc7!important;
+  filter:drop-shadow(0 2px 1px rgba(18,91,134,.18))!important;
+}
+
+body.word-mode .word-experience .word-pause-card button:hover,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card button:hover {
+  transform:translateY(-2px)!important;
+  filter:brightness(1.04)!important;
+}
+
+body.word-mode .word-experience .word-pause-card button:active,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card button:active {
+  transform:translateY(3px)!important;
+}
+
+@media(max-width:600px) {
+  body.word-mode .word-experience .word-pause-card,
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card {
+    width:min(344px,calc(100vw - 28px))!important;
+    padding:22px 18px 20px!important;
+    border-radius:25px!important;
+  }
+  body.word-mode .word-experience .word-pause-card button,
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-pause-card button {
+    min-height:52px!important;
+    border-radius:17px!important;
+  }
+}

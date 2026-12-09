@@ -1,0 +1,2306 @@
+/* Final responsive launcher overrides loaded after all legacy styles. */
+@media (min-width: 601px) {
+  html body.launcher-active .start-screen.launcher-screen {
+    background-image: url("assets/match-word-landscape-bg.webp") !important;
+    background-position: center center !important;
+    background-size: 100% 100% !important;
+    background-repeat: no-repeat !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .launcher-panel.launcher-panel {
+    width: min(94vw, 78svh) !important;
+    max-width: none !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .game-card.game-card > strong {
+    max-width: none !important;
+    white-space: normal !important;
+    font-size: clamp(12px, 2.1svh, 20px) !important;
+    line-height: 1 !important;
+    padding: 3px 5px !important;
+  }
+}
+
+/* Games 19–20 use the supplied finished preview artwork. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(19) > .reference-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(20) > .reference-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(21) > .reference-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(22) > .reference-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(23) > .reference-scene {
+  display: block !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #d9f5ff !important;
+  box-shadow: inset 0 2px 8px #fff8 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(19) > .reference-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(20) > .reference-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(21) > .reference-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(22) > .reference-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(23) > .reference-scene > .reference-card-image {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  margin: 0 !important;
+  border-radius: 14px;
+}
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(19) > .reference-scene > .reference-card-image,
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(20) > .reference-scene > .reference-card-image,
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(21) > .reference-scene > .reference-card-image,
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(22) > .reference-scene > .reference-card-image,
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(23) > .reference-scene > .reference-card-image {
+    border-radius: 10px;
+  }
+}
+
+/* Final direct theme mapping for Games 19–27. */
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shape-match"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="color-sort"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="memory-grid"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="animal-audio"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="count-match"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] {
+  --card-accent: #f08a16 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="color-sort"] { --card-accent: #ed3d78 !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="memory-grid"] { --card-accent: #7a45df !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="animal-audio"] { --card-accent: #1a9eda !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="count-match"] { --card-accent: #f4a51c !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"] { --card-accent: #4baa2f !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"] { --card-accent: #df3d5f !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"] { --card-accent: #6656d9 !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] { --card-accent: #1aa8b1 !important; }
+
+/* Homepage logo only: the artwork already contains its own two ropes. */
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-brand-board {
+  position: relative !important;
+  overflow: visible !important;
+  transform: translateY(-40px) !important;
+}
+
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-brand-board::before,
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-brand-board::after {
+  content: none !important;
+  display: none !important;
+}
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen {
+    padding: 10px 8px 8px !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .launcher-topbar {
+    flex: 0 0 92px !important;
+    height: 92px !important;
+    min-height: 92px !important;
+    grid-template-columns: 44px minmax(0, 1fr) 44px !important;
+    align-items: start !important;
+    gap: 5px !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .launcher-title-stack,
+  html body.launcher-active .start-screen.launcher-screen .launcher-brand-board {
+    width: 100% !important;
+    height: 92px !important;
+    min-height: 92px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .launcher-brand-board {
+    background-size: 100% 100% !important;
+    transform: translateY(-40px) !important;
+  }
+
+  html body.launcher-active .start-screen.launcher-screen .launcher-panel.launcher-panel {
+    justify-content: flex-start !important;
+    margin-top: 14px !important;
+  }
+}
+
+/* Games 10–18: compact reference-style cards with richer visual scenes. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(10) { --card-accent: #ff9416; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(11) { --card-accent: #ef3f83; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(12) { --card-accent: #7c48df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) {
+  position: relative !important;
+  grid-template-rows: 30px minmax(0, 1fr) 40px !important;
+  gap: 4px !important;
+  padding: 4px !important;
+  overflow: hidden !important;
+  border: 4px solid #fff !important;
+  border-radius: 24px !important;
+  background: linear-gradient(145deg, #ffffffd9, #fff9e7c9) !important;
+  box-shadow: 0 5px 0 color-mix(in srgb, var(--card-accent) 78%, #754315) !important;
+  isolation: isolate;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18)::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border-radius: 17px;
+  pointer-events: none;
+  background: linear-gradient(120deg, #fff8 0 16%, transparent 31% 70%, #fff2 84% 100%);
+  mix-blend-mode: screen;
+  z-index: 3;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .game-number {
+  z-index: 4 !important;
+  width: 42px !important;
+  height: 42px !important;
+  margin: -7px 0 0 -7px !important;
+  border: 3px solid #fff !important;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--card-accent) 80%, #fff), var(--card-accent)) !important;
+  box-shadow: 0 3px 0 color-mix(in srgb, var(--card-accent) 70%, #724315), 0 4px 10px #5b341c55 !important;
+  font-size: 21px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > strong {
+  z-index: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 0 !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  padding: 4px 7px !important;
+  border-radius: 18px !important;
+  color: #fff !important;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--card-accent) 86%, #fff), var(--card-accent)) !important;
+  box-shadow: inset 0 2px #fff8, 0 3px 0 color-mix(in srgb, var(--card-accent) 72%, #71350f) !important;
+  font-size: clamp(12px, 1.25vw, 18px) !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+  text-wrap: balance;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > span:last-child { display: none !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .new-art-scene {
+  z-index: 1 !important;
+  position: relative !important;
+  display: grid !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  overflow: hidden !important;
+  place-items: center;
+  border-radius: 17px !important;
+  border: 2px solid #ffffffc9 !important;
+  background: linear-gradient(145deg, #effcff, #c6efff) !important;
+  box-shadow: inset 0 2px 9px #fff9, inset 0 -5px 0 #178bc544 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) .new-art-scene img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* 10 — Memory Match */
+html body.launcher-active .memory-scene { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 5px; padding: 6px; background: linear-gradient(145deg, #c9f7ff, #83d8f2) !important; }
+html body.launcher-active .memory-tile { display: grid; min-width: 0; min-height: 0; place-items: center; border: 2px solid #fff; border-radius: 9px; background: #fff4d9; box-shadow: 0 3px 0 #a85e22, inset 0 2px #fff; color: #fff; font: 900 clamp(22px, 3vw, 36px)/1 Arial, sans-serif; }
+html body.launcher-active .memory-tile.is-back { background: linear-gradient(145deg, #a34de0, #6733b8); text-shadow: 0 2px #452078; }
+html body.launcher-active .memory-tile img { width: 78% !important; height: 78% !important; }
+
+/* 11 — Sort & Match */
+html body.launcher-active .sort-scene { grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: end; gap: 4px; padding: 5px 4px 6px; background: linear-gradient(180deg, #bdf4ff 0 55%, #82d163 56% 100%) !important; }
+html body.launcher-active .sort-basket { display: flex; min-width: 0; height: 75%; flex-direction: column; align-items: center; justify-content: flex-start; border: 2px solid #fff; border-radius: 8px 8px 13px 13px; background: linear-gradient(#ff5858 0 32%, #e52b2b 33%); box-shadow: 0 3px 0 #a32622; color: #fff; }
+html body.launcher-active .sort-basket.animals { background: linear-gradient(#249be7 0 32%, #0873bf 33%); }
+html body.launcher-active .sort-basket.vehicles { background: linear-gradient(#ffc33b 0 32%, #ee8a00 33%); }
+html body.launcher-active .sort-basket img { width: 76% !important; height: 57% !important; margin-top: -22%; filter: drop-shadow(0 2px 1px #59300c66); }
+html body.launcher-active .sort-basket b { margin-top: auto; padding: 1px 2px 3px; color: #602b13; font: 900 clamp(7px, .85vw, 12px)/1 Arial, sans-serif; text-align: center; }
+
+/* 12 — Which One Is Different? */
+html body.launcher-active .odd-scene { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-template-rows: repeat(2, minmax(0, 1fr)); gap: 5px; padding: 6px; background: linear-gradient(145deg, #efe4ff, #c7adff) !important; }
+html body.launcher-active .odd-tile { display: grid; min-width: 0; min-height: 0; place-items: center; border: 2px solid #d8c6b2; border-radius: 9px; background: #fffdf6; box-shadow: 0 3px 0 #a47850, inset 0 2px #fff; }
+html body.launcher-active .odd-tile.is-different { border-color: #ff9e21; box-shadow: 0 3px 0 #bf6418, 0 0 0 2px #ffd34d inset; }
+html body.launcher-active .odd-tile img { width: 75% !important; height: 75% !important; }
+
+/* 13 — Rainbow Letter Trace */
+html body.launcher-active .trace-scene { background: linear-gradient(145deg, #fff, #e9f5ff) !important; }
+html body.launcher-active .trace-letter { font: 900 clamp(55px, 8vw, 100px)/.82 Arial, sans-serif; letter-spacing: -8px; background: linear-gradient(180deg, #ff3e35 7%, #ff9d22 25%, #ffe225 42%, #39c94b 58%, #1e9feb 76%, #873be0 95%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-stroke: 3px #fff; filter: drop-shadow(0 4px 0 #63317d55); }
+html body.launcher-active .trace-path { position: absolute; top: 53%; left: 22%; color: #fff; font: 900 clamp(10px, 1.4vw, 18px)/1 Arial, sans-serif; letter-spacing: 2px; transform: rotate(-4deg); text-shadow: 0 1px #26a4d1; }
+html body.launcher-active .trace-hand { position: absolute; right: 5%; bottom: 3%; font-size: clamp(30px, 4vw, 54px); transform: rotate(-20deg); filter: drop-shadow(0 3px 1px #683c2b66); }
+html body.launcher-active .trace-spark { position: absolute; color: #ffc400; font-size: clamp(16px, 2.2vw, 28px); text-shadow: 0 2px #e08e00; }
+html body.launcher-active .trace-spark.spark-one { top: 10%; left: 11%; }
+html body.launcher-active .trace-spark.spark-two { top: 18%; right: 12%; }
+
+/* 14 — Butterfly Letter Hunt */
+html body.launcher-active .hunt-scene { background: linear-gradient(180deg, #9deaff 0 58%, #9bdc63 59% 100%) !important; }
+html body.launcher-active .hunt-butterfly { position: absolute; display: grid; place-items: center; width: 34%; height: 58%; }
+html body.launcher-active .hunt-butterfly img { position: absolute; width: 100% !important; height: 100% !important; filter: drop-shadow(0 3px 1px #643b5666); }
+html body.launcher-active .hunt-butterfly b { z-index: 1; margin-top: 3px; color: #fff; font: 900 clamp(14px, 2vw, 24px)/1 Arial, sans-serif; text-shadow: 0 2px #70348f; }
+html body.launcher-active .hunt-one { left: 5%; top: 5%; transform: rotate(-12deg); }
+html body.launcher-active .hunt-two { left: 34%; top: 30%; width: 39%; height: 63%; transform: rotate(7deg); }
+html body.launcher-active .hunt-three { right: 4%; top: 6%; transform: rotate(15deg); }
+
+/* 15 — Beginning Sound Match */
+html body.launcher-active .beginning-scene { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr 28%; gap: 4px; padding: 5px 6px; background: linear-gradient(180deg, #a8e8ff, #e9ffd1) !important; }
+html body.launcher-active .beginning-apple { grid-column: 1 / -1; width: 47% !important; height: 100% !important; filter: drop-shadow(0 3px 2px #693a2455); }
+html body.launcher-active .letter-choice { display: grid; place-items: center; min-width: 0; border: 2px solid #fff; border-radius: 8px; color: #fff; font: 900 clamp(16px, 2.6vw, 28px)/1 Arial, sans-serif; text-shadow: 0 2px #733; box-shadow: 0 3px 0 #864b34; }
+html body.launcher-active .letter-choice.red { background: linear-gradient(#ff5565, #da1f43); }
+html body.launcher-active .letter-choice.blue { background: linear-gradient(#49c9ff, #147ee0); }
+html body.launcher-active .letter-choice.green { background: linear-gradient(#75dd42, #3caa1c); }
+
+/* 16 — Ending Sound Match */
+html body.launcher-active .ending-scene { grid-template-columns: repeat(3, minmax(0, 1fr)); grid-template-rows: 1fr 28%; gap: 3px; padding: 3px 5px; background: linear-gradient(180deg, #a6e9ff, #b7e66b) !important; }
+html body.launcher-active .ending-sun { position: absolute; top: 0; left: 7%; width: 28% !important; height: 65% !important; }
+html body.launcher-active .ending-word { z-index: 1; display: flex; grid-column: 1 / -1; gap: 2px; align-items: center; justify-content: center; color: #fff; font: 900 clamp(23px, 3.5vw, 42px)/1 Arial, sans-serif; text-shadow: 0 3px #2c83a9; }
+html body.launcher-active .ending-word b:nth-child(1) { color: #ef3737; } html body.launcher-active .ending-word b:nth-child(2) { color: #138eea; } html body.launcher-active .ending-word b:nth-child(3) { color: #4fbd36; }
+html body.launcher-active .ending-choice { display: grid; place-items: center; border: 2px solid #fff; border-radius: 8px; background: linear-gradient(#68caff, #1989e6); color: #fff; font: 900 clamp(14px, 2vw, 24px)/1 Arial, sans-serif; text-shadow: 0 2px #1266a0; box-shadow: 0 3px 0 #12689c; }
+html body.launcher-active .ending-choice.pink { background: linear-gradient(#ff9eca, #e9438b); } html body.launcher-active .ending-choice.purple { background: linear-gradient(#c99bff, #8343d6); }
+
+/* 17 — Phonics Train */
+html body.launcher-active .train-scene { grid-template-columns: 47% repeat(3, minmax(0, 1fr)); align-items: end; gap: 2px; padding: 5px 3px; background: linear-gradient(180deg, #a5e9ff 0 57%, #82d56c 58% 100%) !important; }
+html body.launcher-active .train-image { width: 100% !important; height: 78% !important; align-self: end; }
+html body.launcher-active .train-wagon { display: grid; place-items: center; align-self: end; height: 49%; min-width: 0; border: 2px solid #fff; border-radius: 4px; background: linear-gradient(#ffcf4c, #ed8319); color: #fff; font: 900 clamp(13px, 2.2vw, 27px)/1 Arial, sans-serif; text-shadow: 0 2px #864317; box-shadow: 0 3px 0 #9c5013; }
+html body.launcher-active .train-wagon.wagon-b { background: linear-gradient(#ff9a49, #d94b22); } html body.launcher-active .train-wagon.wagon-c { background: linear-gradient(#67d6ff, #1987d3); }
+
+/* 18 — Pop Number Balloons */
+html body.launcher-active .number-scene { background: linear-gradient(180deg, #a9edff, #b9eb7d) !important; }
+html body.launcher-active .number-ball { position: absolute; display: grid; place-items: center; width: 30%; aspect-ratio: 1; border: 3px solid #fff; border-radius: 50%; color: #fff; font: 900 clamp(20px, 3vw, 38px)/1 Arial, sans-serif; text-shadow: 0 3px #713649; box-shadow: inset 5px 5px 7px #fff8, inset -4px -5px 0 #0002, 0 4px 0 #80523e; }
+html body.launcher-active .number-ball::after { content: ""; position: absolute; bottom: -17%; left: 50%; width: 2px; height: 25%; background: #81522c; }
+html body.launcher-active .ball-two { left: 7%; top: 22%; background: linear-gradient(145deg, #4bc7ff, #1384e1); } html body.launcher-active .ball-five { left: 34%; top: 4%; width: 37%; background: linear-gradient(145deg, #ff627b, #e72b50); } html body.launcher-active .ball-three { right: 5%; top: 12%; width: 25%; background: linear-gradient(145deg, #ffe14d, #efa019); } html body.launcher-active .ball-seven { right: 11%; bottom: 6%; width: 27%; background: linear-gradient(145deg, #bd7aff, #7437db); }
+html body.launcher-active .number-pointer { position: absolute; right: 30%; bottom: 0; z-index: 2; font-size: clamp(24px, 3.5vw, 46px); transform: rotate(-18deg); filter: drop-shadow(0 3px 1px #57342566); }
+
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) {
+    grid-template-rows: 26px minmax(0, 1fr) 34px !important;
+    gap: 3px !important;
+    padding: 3px !important;
+    border-width: 3px !important;
+    border-radius: 18px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .game-number { width: 33px !important; height: 33px !important; font-size: 16px !important; }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > strong { min-height: 34px !important; padding: 2px 3px !important; border-radius: 12px !important; font-size: clamp(8px, 2.45vw, 13px) !important; }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .new-art-scene { border-radius: 12px !important; }
+  html body.launcher-active .sort-basket b { font-size: 6px; }
+  html body.launcher-active .trace-letter { -webkit-text-stroke-width: 2px; }
+  html body.launcher-active .memory-tile { border-width: 1px; border-radius: 6px; }
+  html body.launcher-active .letter-choice, html body.launcher-active .ending-choice, html body.launcher-active .train-wagon { border-width: 1px; border-radius: 5px; }
+}
+
+/* Match the Word intro: keep the title, Play and utility actions on one centered axis. */
+body.word-mode .word-experience .word-top-controls {
+  inset: clamp(12px, 2.4vh, 24px) clamp(14px, 3.2vw, 48px) auto;
+  align-items: center;
+}
+
+body.word-mode .word-experience .word-top-controls .word-round-button {
+  flex: 0 0 auto;
+  width: clamp(50px, 5.2vw, 66px);
+  height: clamp(50px, 5.2vw, 66px);
+  display: grid;
+  place-items: center;
+  padding: 0;
+  line-height: 1;
+}
+
+body.word-mode .word-experience .word-home-view.is-active {
+  width: 100%;
+  min-height: 100%;
+  box-sizing: border-box;
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(14px, 2.4vh, 25px);
+  padding: clamp(84px, 12vh, 124px) 16px clamp(92px, 13vh, 138px);
+}
+
+body.word-mode .word-experience .word-home-view.is-active > .word-title-board {
+  position: relative;
+  inset: auto;
+  flex: 0 0 auto;
+  width: min(560px, 64vw);
+  max-width: 100%;
+  margin: 0 auto;
+  padding: clamp(10px, 1.5vh, 16px) clamp(18px, 4vw, 42px);
+  box-sizing: border-box;
+  transform: none;
+  text-align: center;
+}
+
+body.word-mode .word-experience .word-home-view > .word-title-board h1,
+body.word-mode .word-experience .word-home-view > .word-title-board p {
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+}
+
+body.word-mode .word-experience .word-home-view > .word-title-board h1 {
+  font-size: clamp(36px, 5vw, 62px);
+  line-height: .94;
+}
+
+body.word-mode .word-experience .word-home-view > .word-title-board p {
+  margin-top: clamp(6px, 1.2vh, 12px);
+  padding: 6px clamp(14px, 2.2vw, 24px);
+  font-size: clamp(13px, 1.7vw, 20px);
+}
+
+body.word-mode .word-experience .word-home-view > .word-main-play {
+  position: relative;
+  inset: auto;
+  flex: 0 0 auto;
+  min-width: clamp(190px, 25vw, 240px);
+  margin: 0 auto;
+  padding: 10px 32px;
+  transform: none;
+}
+
+body.word-mode .word-experience .word-home-view > .word-home-actions {
+  position: relative;
+  inset: auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: clamp(8px, 1.2vw, 14px);
+  width: min(560px, 64vw);
+  margin: 0 auto;
+  transform: none;
+}
+
+body.word-mode .word-experience .word-home-view .word-action-button {
+  min-width: 0;
+  min-height: 52px;
+  height: 52px;
+  padding: 8px clamp(6px, 1vw, 12px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  white-space: nowrap;
+  font-size: clamp(12px, 1.35vw, 16px);
+}
+
+body.word-mode .word-experience .word-elephant,
+body.word-mode .word-experience .word-giraffe {
+  top: auto;
+  bottom: 0;
+  width: clamp(112px, 15vw, 190px);
+  max-height: 33vh;
+  object-fit: contain;
+}
+
+body.word-mode .word-experience .word-elephant { left: clamp(4px, 2vw, 30px); }
+body.word-mode .word-experience .word-giraffe { right: clamp(4px, 2vw, 30px); }
+
+@media (max-width: 600px) {
+  body.word-mode .word-experience .word-top-controls {
+    inset: 10px 12px auto;
+  }
+
+  body.word-mode .word-experience .word-top-controls .word-round-button {
+    width: 48px;
+    height: 48px;
+    font-size: 28px;
+  }
+
+  body.word-mode .word-experience .word-home-view.is-active {
+    gap: clamp(12px, 2vh, 18px);
+    padding: 76px 10px 82px;
+  }
+
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board {
+    width: min(86vw, 380px);
+    padding: 9px 14px;
+    border-width: 4px;
+  }
+
+  body.word-mode .word-experience .word-home-view > .word-title-board h1 {
+    font-size: clamp(35px, 9vw, 42px);
+  }
+
+  body.word-mode .word-experience .word-home-view > .word-title-board p {
+    margin-top: 6px;
+    padding: 5px 12px;
+    font-size: clamp(12px, 3.4vw, 14px);
+  }
+
+  body.word-mode .word-experience .word-home-view > .word-main-play {
+    min-width: min(200px, 58vw);
+    padding: 9px 24px;
+    font-size: clamp(23px, 6.5vw, 28px);
+  }
+
+  body.word-mode .word-experience .word-home-view > .word-home-actions {
+    width: min(94vw, 390px);
+    gap: 7px;
+  }
+
+  body.word-mode .word-experience .word-home-view .word-action-button {
+    min-height: 48px;
+    height: 48px;
+    padding: 6px 3px;
+    border-width: 2px;
+    border-radius: 13px;
+    font-size: clamp(10px, 3.1vw, 13px);
+  }
+
+  body.word-mode .word-experience .word-elephant,
+  body.word-mode .word-experience .word-giraffe {
+    width: clamp(102px, 30vw, 124px);
+    max-height: 24vh;
+    opacity: .86;
+  }
+
+  body.word-mode .word-experience .word-elephant { left: -12px; }
+  body.word-mode .word-experience .word-giraffe { right: -10px; }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board,
+  body.word-mode .word-experience .word-home-view > .word-home-actions {
+    width: min(560px, 74vw);
+  }
+}
+
+@media (max-height: 620px) {
+  body.word-mode .word-experience .word-home-view.is-active {
+    gap: 10px;
+    padding-top: 66px;
+    padding-bottom: 58px;
+  }
+
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board {
+    padding-top: 7px;
+    padding-bottom: 7px;
+  }
+
+  body.word-mode .word-experience .word-home-view > .word-title-board h1 {
+    font-size: clamp(32px, 8vh, 54px);
+  }
+
+  body.word-mode .word-experience .word-elephant,
+  body.word-mode .word-experience .word-giraffe {
+    max-height: 20vh;
+  }
+}
+
+/* The legacy stylesheet contains important-positioned intro rules; pin the final flow last. */
+body.word-mode .word-experience .word-top-controls { inset: clamp(12px, 2.4vh, 24px) clamp(14px, 3.2vw, 48px) auto !important; align-items: center !important; }
+body.word-mode .word-experience .word-top-controls .word-round-button { width: clamp(50px, 5.2vw, 66px) !important; height: clamp(50px, 5.2vw, 66px) !important; }
+body.word-mode .word-experience .word-home-view.is-active { width: 100% !important; min-height: 100% !important; box-sizing: border-box !important; display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: center !important; gap: clamp(14px, 2.4vh, 25px) !important; padding: clamp(84px, 12vh, 124px) 16px clamp(92px, 13vh, 138px) !important; }
+body.word-mode .word-experience .word-home-view.is-active > .word-title-board { position: relative !important; inset: auto !important; flex: 0 0 auto !important; width: min(560px, 64vw) !important; max-width: 100% !important; margin: 0 auto !important; padding: clamp(10px, 1.5vh, 16px) clamp(18px, 4vw, 42px) !important; box-sizing: border-box !important; transform: none !important; text-align: center !important; }
+body.word-mode .word-experience .word-home-view.is-active > .word-title-board h1 { font-size: clamp(36px, 5vw, 62px) !important; line-height: .94 !important; margin-left: auto !important; margin-right: auto !important; text-align: center !important; }
+body.word-mode .word-experience .word-home-view.is-active > .word-title-board p { margin: clamp(6px, 1.2vh, 12px) auto 0 !important; padding: 6px clamp(14px, 2.2vw, 24px) !important; font-size: clamp(13px, 1.7vw, 20px) !important; text-align: center !important; }
+body.word-mode .word-experience .word-home-view.is-active > .word-main-play { position: relative !important; inset: auto !important; flex: 0 0 auto !important; min-width: clamp(190px, 25vw, 240px) !important; margin: 0 auto !important; padding: 10px 32px !important; transform: none !important; }
+body.word-mode .word-experience .word-home-view.is-active > .word-home-actions { position: relative !important; inset: auto !important; display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; align-items: stretch !important; gap: clamp(8px, 1.2vw, 14px) !important; width: min(560px, 64vw) !important; margin: 0 auto !important; transform: none !important; }
+body.word-mode .word-experience .word-home-view.is-active .word-action-button { min-width: 0 !important; min-height: 52px !important; height: 52px !important; padding: 8px clamp(6px, 1vw, 12px) !important; display: flex !important; align-items: center !important; justify-content: center !important; white-space: nowrap !important; font-size: clamp(12px, 1.35vw, 16px) !important; }
+body.word-mode .word-experience .word-elephant, body.word-mode .word-experience .word-giraffe { top: auto !important; bottom: 0 !important; width: clamp(112px, 15vw, 190px) !important; max-height: 33vh !important; object-fit: contain !important; }
+body.word-mode .word-experience .word-elephant { left: clamp(4px, 2vw, 30px) !important; }
+body.word-mode .word-experience .word-giraffe { right: clamp(4px, 2vw, 30px) !important; }
+
+@media (max-width: 600px) {
+  body.word-mode .word-experience .word-top-controls { inset: 10px 12px auto !important; }
+  body.word-mode .word-experience .word-top-controls .word-round-button { width: 48px !important; height: 48px !important; font-size: 28px !important; }
+  body.word-mode .word-experience .word-home-view.is-active { gap: clamp(12px, 2vh, 18px) !important; padding: 76px 10px 82px !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board { width: min(86vw, 380px) !important; padding: 9px 14px !important; border-width: 4px !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board h1 { font-size: clamp(35px, 9vw, 42px) !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board p { margin-top: 6px !important; padding: 5px 12px !important; font-size: clamp(12px, 3.4vw, 14px) !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-main-play { min-width: min(200px, 58vw) !important; padding: 9px 24px !important; font-size: clamp(23px, 6.5vw, 28px) !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-home-actions { width: min(94vw, 390px) !important; gap: 7px !important; }
+  body.word-mode .word-experience .word-home-view.is-active .word-action-button { min-height: 48px !important; height: 48px !important; padding: 6px 3px !important; border-width: 2px !important; border-radius: 13px !important; font-size: clamp(10px, 3.1vw, 13px) !important; }
+  body.word-mode .word-experience .word-elephant, body.word-mode .word-experience .word-giraffe { width: clamp(102px, 30vw, 124px) !important; max-height: 24vh !important; opacity: .86 !important; }
+  body.word-mode .word-experience .word-elephant { left: 4px !important; }
+  body.word-mode .word-experience .word-giraffe { right: 4px !important; }
+}
+
+@media (min-width: 601px) and (max-width: 900px) {
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board,
+  body.word-mode .word-experience .word-home-view.is-active > .word-home-actions { width: min(560px, 74vw) !important; }
+}
+
+@media (max-height: 620px) {
+  body.word-mode .word-experience .word-home-view.is-active { gap: 10px !important; padding-top: 66px !important; padding-bottom: 58px !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board { padding-top: 7px !important; padding-bottom: 7px !important; }
+  body.word-mode .word-experience .word-home-view.is-active > .word-title-board h1 { font-size: clamp(32px, 8vh, 54px) !important; }
+  body.word-mode .word-experience .word-elephant, body.word-mode .word-experience .word-giraffe { max-height: 20vh !important; }
+}
+
+.launcher-settings-modal {
+  position: fixed;
+  z-index: 5000;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 18px;
+  background: rgba(12, 54, 57, .58);
+  opacity: 0;
+  transition: opacity .18s ease;
+}
+
+.launcher-settings-open-toggle {
+  position: fixed;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.launcher-settings-open-toggle:not(:checked) ~ .launcher-settings-modal {
+  display: none !important;
+}
+
+.launcher-settings-open-toggle:checked ~ .launcher-settings-modal {
+  display: grid !important;
+  opacity: 1;
+}
+
+.launcher-settings-open-toggle:checked ~ .launcher-settings-modal .launcher-settings-card {
+  transform: translateY(0) scale(1);
+}
+
+.launcher-settings-modal[hidden] {
+  display: none !important;
+}
+
+.launcher-settings-modal.is-open {
+  opacity: 1;
+}
+
+.launcher-settings-card {
+  position: relative;
+  width: min(430px, 92vw);
+  padding: 25px 24px 22px;
+  border: 6px solid #fff2b5;
+  border-radius: 30px;
+  background: linear-gradient(180deg, #ffcf48, #ff8d20);
+  box-shadow: inset 0 -9px rgba(142, 63, 10, .22), 0 12px 0 rgba(75, 45, 14, .28), 0 22px 45px rgba(8, 42, 45, .38);
+  transform: scale(.9);
+  transition: transform .18s ease;
+}
+
+.launcher-settings-modal.is-open .launcher-settings-card {
+  transform: scale(1);
+}
+
+.launcher-settings-card h2 {
+  margin: 0 0 18px;
+  color: #74340d;
+  text-align: center;
+  font: 1000 clamp(30px, 7vw, 45px)/1 "Trebuchet MS", Arial, sans-serif;
+  text-shadow: 0 2px #fff3b5;
+}
+
+.launcher-settings-close {
+  position: absolute;
+  top: 9px;
+  right: 10px;
+  width: 42px;
+  height: 42px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  color: #fff;
+  background: #ef4561;
+  font: 900 29px/1 Arial, sans-serif;
+  cursor: pointer;
+  box-shadow: 0 4px #a6243e;
+}
+
+.launcher-settings-row {
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 12px;
+  padding: 15px;
+  border: 4px solid #ffd463;
+  border-radius: 20px;
+  background: #fffdf2;
+  box-shadow: inset 0 -5px rgba(217, 153, 45, .14);
+}
+
+.launcher-settings-symbol {
+  width: 50px;
+  height: 50px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(#40ccff, #087bea);
+  font-size: 28px;
+  box-shadow: inset 0 3px rgba(255,255,255,.5), 0 4px #075cb4;
+}
+
+.launcher-settings-row strong,
+.launcher-settings-row small {
+  display: block;
+  color: #703a18;
+  font-family: "Trebuchet MS", Arial, sans-serif;
+}
+
+.launcher-settings-row strong { font-size: 19px; }
+.launcher-settings-row small { margin-top: 3px; font-size: 12px; }
+
+.launcher-setting-toggle {
+  appearance: none;
+  -webkit-appearance: none;
+  position: relative;
+  width: 76px;
+  height: 40px;
+  padding: 0 8px 0 35px;
+  border: 3px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  background: #40bd2d;
+  cursor: pointer;
+  box-shadow: 0 4px #24831a;
+  font: 900 12px/1 Arial, sans-serif;
+}
+
+.launcher-setting-toggle::before {
+  content: "";
+  position: absolute;
+  left: 4px;
+  top: 4px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 2px 4px rgba(0,0,0,.2);
+  transition: transform .18s ease;
+}
+
+.launcher-setting-toggle::after {
+  content: "ON";
+  position: absolute;
+  right: 8px;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.launcher-setting-toggle:not(:checked) {
+  padding: 0 32px 0 6px;
+  background: #9aa6af;
+  box-shadow: 0 4px #65717b;
+}
+
+.launcher-setting-toggle:not(:checked)::before {
+  transform: translateX(36px);
+}
+
+.launcher-setting-toggle:not(:checked)::after {
+  content: "OFF";
+  right: auto;
+  left: 7px;
+}
+
+.launcher-settings-done {
+  min-width: 150px;
+  display: block;
+  margin: 18px auto 0;
+  padding: 10px 24px;
+  border: 4px solid #fff;
+  border-radius: 999px;
+  color: #fff;
+  background: linear-gradient(#67dc38, #27a91c);
+  box-shadow: 0 5px #1d7e17;
+  cursor: pointer;
+  font: 1000 21px/1 "Trebuchet MS", Arial, sans-serif;
+}
+
+@media (max-width: 420px) {
+  .launcher-settings-card { padding: 22px 14px 18px; border-width: 4px; }
+  .launcher-settings-row { grid-template-columns: 44px minmax(0, 1fr) 68px; gap: 8px; padding: 11px 9px; }
+  .launcher-settings-symbol { width: 42px; height: 42px; font-size: 23px; }
+  .launcher-settings-row strong { font-size: 15px; }
+  .launcher-settings-row small { font-size: 10px; }
+  .launcher-setting-toggle { width: 68px; }
+  .launcher-setting-toggle.is-off span { transform: translateX(28px); }
+}
+
+/* Keep decorative text shadows from being clipped at mobile or desktop sizes. */
+body.word-mode .word-experience .word-title-board h1,
+body.word-mode .word-experience .word-title-board h1 span,
+body.word-mode .word-experience .word-title-board h1 strong {
+  line-height: 1.05 !important;
+  overflow: visible !important;
+}
+
+/* Game 01 level selection: compact wooden header and a balanced 2 x 2 card board. */
+body.word-mode .word-experience .word-level-view.is-active {
+  width: 100% !important;
+  min-height: 100% !important;
+  box-sizing: border-box !important;
+  align-content: center !important;
+  justify-items: center !important;
+  gap: clamp(12px, 2vh, 20px) !important;
+  padding: clamp(76px, 10vh, 94px) 14px 24px !important;
+}
+
+body.word-mode .word-experience .word-level-view > .word-back-button {
+  position: absolute !important;
+  top: clamp(12px, 2.4vh, 24px) !important;
+  left: clamp(14px, 3.2vw, 48px) !important;
+  width: clamp(50px, 5.2vw, 66px) !important;
+  height: clamp(50px, 5.2vw, 66px) !important;
+  display: grid !important;
+  place-items: center !important;
+  padding: 0 !important;
+  border-width: 3px !important;
+  line-height: 1 !important;
+}
+
+body.word-mode .word-experience .word-level-view > .word-panel-title {
+  position: relative !important;
+  min-width: 0 !important;
+  width: min(470px, 72vw) !important;
+  margin: 0 auto !important;
+  padding: 12px 44px !important;
+  border-width: 4px !important;
+  border-radius: 28px 32px 24px 28px / 28px 26px 24px 26px !important;
+  font-size: clamp(27px, 3.4vw, 42px) !important;
+  line-height: 1 !important;
+  text-shadow: 0 3px #713514 !important;
+  box-shadow: inset 0 4px #ffffff35, inset 0 -6px #4b230d35, 0 6px #62300f, 0 12px 18px #1d5f2738 !important;
+}
+
+body.word-mode .word-experience .word-level-view > .word-panel-title::before,
+body.word-mode .word-experience .word-level-view > .word-panel-title::after {
+  position: absolute;
+  top: 50%;
+  color: #54bd35;
+  font-size: .78em;
+  line-height: 1;
+  text-shadow: 0 2px #176b25;
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+body.word-mode .word-experience .word-level-view > .word-panel-title::before { content: "❧"; left: 10px; }
+body.word-mode .word-experience .word-level-view > .word-panel-title::after { content: "❧"; right: 10px; transform: translateY(-50%) scaleX(-1); }
+
+body.word-mode .word-experience .word-level-cards {
+  width: min(660px, 88vw) !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(2, minmax(0, 1fr)) !important;
+  gap: clamp(10px, 1.6vh, 15px) clamp(10px, 1.5vw, 16px) !important;
+  align-items: stretch !important;
+}
+
+body.word-mode .word-experience .word-level-card {
+  height: clamp(176px, 24vh, 224px) !important;
+  min-height: 0 !important;
+  padding: 0 10px 8px !important;
+  display: grid !important;
+  grid-template-rows: auto minmax(0, 1fr) auto auto auto !important;
+  align-content: stretch !important;
+  justify-items: center !important;
+  gap: 0 !important;
+  border-width: 4px !important;
+  border-radius: 22px !important;
+  background: linear-gradient(145deg, #fffef7, #f3f8e7) !important;
+  transition: transform .16s ease, filter .16s ease, box-shadow .16s ease !important;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.word-mode .word-experience .word-level-card > b {
+  width: calc(100% + 20px) !important;
+  margin: 0 -10px !important;
+  padding: 7px 10px !important;
+  border-radius: 16px 16px 10px 10px !important;
+  font-size: clamp(15px, 1.65vw, 20px) !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  box-shadow: inset 0 3px #ffffff48, 0 3px #387d1a55 !important;
+}
+
+body.word-mode .word-experience .word-level-card .level-art {
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 4px 0 !important;
+  display: grid !important;
+  place-items: center !important;
+  font-size: 1px !important;
+}
+
+body.word-mode .word-experience .word-level-card .level-art-image {
+  width: min(112px, 24vw) !important;
+  height: clamp(72px, 12vh, 102px) !important;
+  object-fit: contain !important;
+  filter: drop-shadow(0 5px 4px #39452633) !important;
+}
+
+body.word-mode .word-experience .word-level-card > strong {
+  align-self: center !important;
+  margin: 0 !important;
+  color: #198e24 !important;
+  font-size: clamp(16px, 1.8vw, 22px) !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+}
+
+body.word-mode .word-experience .word-level-card > small {
+  align-self: center !important;
+  margin: 2px 0 0 !important;
+  font-size: clamp(16px, 1.9vw, 22px) !important;
+  line-height: 1 !important;
+  letter-spacing: 2px !important;
+}
+
+body.word-mode .word-experience .word-level-card > i {
+  position: static !important;
+  align-self: center !important;
+  justify-self: center !important;
+  min-width: 34px !important;
+  min-height: 26px !important;
+  margin-top: 3px !important;
+  padding: 1px 8px !important;
+  display: grid !important;
+  place-items: center !important;
+  border: 2px solid #fff !important;
+  border-radius: 999px !important;
+  color: #fff !important;
+  background: linear-gradient(#c3d0d3, #778d94) !important;
+  box-shadow: inset 0 2px #ffffff70, 0 2px #556a72 !important;
+  font-size: 17px !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+}
+
+body.word-mode .word-experience .word-level-card > i[hidden] { display: none !important; }
+body.word-mode .word-experience .word-level-card:not(.locked) {
+  border-color: #fff !important;
+  box-shadow: inset 0 0 0 2px #a1e883, inset 0 -7px #4c9a2530, 0 6px #4b9929, 0 10px 18px #28782c35, 0 0 18px #8cff6557 !important;
+}
+body.word-mode .word-experience .word-level-card.locked { filter: saturate(.8) brightness(.98) !important; }
+body.word-mode .word-experience .word-level-card:not(.locked):hover { transform: translateY(-3px) scale(1.015) !important; filter: brightness(1.035) !important; }
+body.word-mode .word-experience .word-level-card:active { transform: translateY(3px) scale(.975) !important; box-shadow: inset 0 2px #ffffff80, 0 2px #437f2c !important; }
+
+body.word-mode .word-experience .word-level-view .word-monkey { top: clamp(66px, 9vh, 90px) !important; left: clamp(6px, 2vw, 28px) !important; width: clamp(74px, 11vw, 130px) !important; max-height: 20vh !important; }
+body.word-mode .word-experience .word-level-view .word-bird { top: clamp(48px, 7vh, 72px) !important; right: clamp(12px, 4vw, 56px) !important; width: clamp(48px, 6vw, 72px) !important; max-height: 13vh !important; }
+body.word-mode .word-experience .word-level-view .word-elephant,
+body.word-mode .word-experience .word-level-view .word-giraffe { bottom: 0 !important; width: clamp(110px, 15vw, 180px) !important; max-height: 26vh !important; }
+body.word-mode .word-experience .word-level-view .word-elephant { left: 4px !important; }
+body.word-mode .word-experience .word-level-view .word-giraffe { right: 4px !important; }
+
+/* Keep the Match the Word gameplay HUD and its image/options in a tidy vertical flow. */
+body.word-mode .word-experience .word-play-view {
+  width: 100% !important;
+  min-height: 100% !important;
+  box-sizing: border-box !important;
+  align-content: start !important;
+  justify-items: center !important;
+  gap: clamp(6px, 1.1vh, 10px) !important;
+  padding: 12px 10px 14px !important;
+}
+
+body.word-mode .word-experience .word-play-header {
+  width: min(1080px, 94vw) !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0 clamp(54px, 12vw, 76px) !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: 58px auto auto !important;
+  justify-items: center !important;
+  align-items: center !important;
+  gap: 4px !important;
+  text-align: center !important;
+}
+
+body.word-mode .word-experience .word-play-header .word-back-button {
+  position: absolute !important;
+  left: 0 !important;
+  top: 0 !important;
+  width: clamp(42px, 4.4vw, 56px) !important;
+  height: clamp(42px, 4.4vw, 56px) !important;
+  justify-self: start !important;
+  font-size: 36px !important;
+  line-height: 1 !important;
+}
+
+body.word-mode .word-experience .word-play-header [data-word-level-title] {
+  position: relative !important;
+  inset: auto !important;
+  grid-row: 1 !important;
+  justify-self: center !important;
+  width: min(440px, 60vw) !important;
+  margin: 0 !important;
+  padding: 8px 16px !important;
+  border: 4px solid #f4b54b !important;
+  border-radius: 23px !important;
+  color: #fff3c7 !important;
+  background: linear-gradient(#b96b2a, #713514) !important;
+  box-shadow: inset 0 4px #ffffff35, 0 5px #62300f !important;
+  font-size: clamp(17px, 2vw, 25px) !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  text-shadow: 0 3px #62250b !important;
+}
+
+body.word-mode .word-experience .word-hearts {
+  position: relative !important;
+  inset: auto !important;
+  grid-row: 2 !important;
+  justify-self: center !important;
+  margin: 0 !important;
+  font-size: clamp(17px, 2vw, 23px) !important;
+  letter-spacing: 3px !important;
+  transform: none !important;
+}
+
+body.word-mode .word-experience .word-progress-pill {
+  position: relative !important;
+  inset: auto !important;
+  grid-row: 3 !important;
+  justify-self: center !important;
+  min-width: 112px !important;
+  margin: 0 !important;
+  padding: 5px 12px !important;
+  text-align: center !important;
+  transform: none !important;
+  box-shadow: inset 0 2px #fff9c9, 0 4px #b46b14 !important;
+}
+
+body.word-mode .word-experience .word-question-card {
+  width: min(500px, 76vw) !important;
+  height: clamp(220px, 34vh, 340px) !important;
+  min-height: 0 !important;
+  max-height: 340px !important;
+  margin: 0 auto !important;
+}
+
+body.word-mode .word-experience .word-question-card img {
+  width: min(290px, 62vw) !important;
+  height: min(270px, 30vh) !important;
+  object-fit: contain !important;
+}
+
+body.word-mode .word-experience .word-choice-row {
+  width: min(930px, 90vw) !important;
+  margin: 2px auto 0 !important;
+  gap: 9px 12px !important;
+}
+
+body.word-mode .word-experience .word-choice {
+  min-height: 58px !important;
+  border-radius: 19px !important;
+  box-shadow: inset 0 -5px #00000010, 0 5px #1478b8, 0 9px 14px #2a4c292e !important;
+}
+
+@media (max-width: 600px) {
+  body.word-mode .word-experience .word-level-view.is-active {
+    gap: 10px !important;
+    padding: 72px 10px 14px !important;
+  }
+  body.word-mode .word-experience .word-level-view > .word-back-button {
+    top: 10px !important;
+    left: 12px !important;
+    width: 48px !important;
+    height: 48px !important;
+    font-size: 34px !important;
+  }
+  body.word-mode .word-experience .word-level-view > .word-panel-title {
+    width: min(80vw, 340px) !important;
+    padding: 10px 36px !important;
+    font-size: clamp(24px, 6.4vw, 31px) !important;
+  }
+  body.word-mode .word-experience .word-level-cards {
+    width: min(94vw, 410px) !important;
+    gap: 9px !important;
+  }
+  body.word-mode .word-experience .word-level-card {
+    height: clamp(168px, 23vh, 188px) !important;
+    padding: 0 7px 6px !important;
+    border-width: 3px !important;
+    border-radius: 17px !important;
+  }
+  body.word-mode .word-experience .word-level-card > b {
+    width: calc(100% + 14px) !important;
+    margin: 0 -7px !important;
+    padding: 6px 5px !important;
+    font-size: clamp(13px, 3.5vw, 16px) !important;
+  }
+  body.word-mode .word-experience .word-level-card .level-art-image {
+    width: min(92px, 23vw) !important;
+    height: clamp(64px, 10vh, 78px) !important;
+  }
+  body.word-mode .word-experience .word-level-card > strong { font-size: clamp(14px, 3.7vw, 17px) !important; }
+  body.word-mode .word-experience .word-level-card > small { font-size: 16px !important; }
+  body.word-mode .word-experience .word-level-card > i { min-height: 22px !important; font-size: 15px !important; }
+  body.word-mode .word-experience .word-level-view .word-monkey { top: 65px !important; left: 2px !important; width: 76px !important; }
+  body.word-mode .word-experience .word-level-view .word-bird { top: 48px !important; right: 10px !important; width: 48px !important; }
+  body.word-mode .word-experience .word-level-view .word-elephant,
+  body.word-mode .word-experience .word-level-view .word-giraffe { width: 108px !important; max-height: 19vh !important; }
+
+  body.word-mode .word-experience .word-play-view {
+    gap: 6px !important;
+    padding: 9px 8px 10px !important;
+  }
+  body.word-mode .word-experience .word-play-header {
+    width: calc(100vw - 16px) !important;
+    padding: 0 46px !important;
+    gap: 3px !important;
+  }
+  body.word-mode .word-experience .word-play-header .word-back-button {
+    width: 42px !important;
+    height: 42px !important;
+    font-size: 32px !important;
+  }
+  body.word-mode .word-experience .word-play-header [data-word-level-title] {
+    width: min(260px, 68vw) !important;
+    padding: 7px 9px !important;
+    border-width: 3px !important;
+    border-radius: 16px !important;
+    font-size: clamp(14px, 3.8vw, 17px) !important;
+  }
+  body.word-mode .word-experience .word-hearts { font-size: 17px !important; letter-spacing: 2px !important; }
+  body.word-mode .word-experience .word-progress-pill { min-width: 98px !important; padding: 4px 9px !important; font-size: 14px !important; }
+  body.word-mode .word-experience .word-question-card {
+    width: min(90vw, 360px) !important;
+    height: clamp(210px, 33vh, 280px) !important;
+    max-height: 280px !important;
+    border-radius: 22px !important;
+  }
+  body.word-mode .word-experience .word-question-card img {
+    width: min(72vw, 270px) !important;
+    height: min(25vh, 205px) !important;
+  }
+  body.word-mode .word-experience .word-choice-row {
+    width: calc(100vw - 18px) !important;
+    gap: 7px !important;
+  }
+  body.word-mode .word-experience .word-choice {
+    min-height: 50px !important;
+    padding: 5px 2px !important;
+    border-width: 3px !important;
+    border-radius: 14px !important;
+    font-size: clamp(13px, 3.8vw, 17px) !important;
+  }
+}
+
+@media (max-height: 680px) {
+  body.word-mode .word-experience .word-level-view.is-active { gap: 8px !important; padding-top: 66px !important; padding-bottom: 10px !important; }
+  body.word-mode .word-experience .word-level-card { height: clamp(154px, 22vh, 180px) !important; }
+  body.word-mode .word-experience .word-level-card .level-art-image { height: clamp(58px, 9vh, 72px) !important; }
+  body.word-mode .word-experience .word-play-view { gap: 5px !important; padding-top: 9px !important; }
+  body.word-mode .word-experience .word-question-card { height: clamp(188px, 30vh, 260px) !important; }
+  body.word-mode .word-experience .word-choice { min-height: 48px !important; }
+}
+
+.game .hud-card span,
+.game .hud-card strong {
+  line-height: 1.2 !important;
+  overflow: visible !important;
+}
+
+/* Game 01 narrow-screen gameplay: one aligned status row and six visible choices. */
+@media (max-width: 600px) {
+  body.word-mode .word-experience .word-top-controls {
+    inset: 8px 8px auto !important;
+    display: grid !important;
+    grid-template-columns: 48px minmax(0, 1fr) 48px !important;
+    align-items: center !important;
+    gap: 6px !important;
+  }
+
+  body.word-mode .word-experience .word-top-controls .word-round-button {
+    width: 48px !important;
+    height: 48px !important;
+    margin: 0 !important;
+  }
+
+  body.word-mode .word-experience .word-top-title {
+    position: relative !important;
+    inset: auto !important;
+    width: 100% !important;
+    min-width: 0 !important;
+    max-width: none !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+
+  body.word-mode .word-experience .word-top-title strong.pl-bubble-title {
+    max-width: 100% !important;
+    font-size: clamp(14px, 4.2vw, 20px) !important;
+    white-space: nowrap !important;
+  }
+
+  body.word-mode .word-experience .word-play-view {
+    min-height: 100svh !important;
+    align-content: start !important;
+    padding: 70px 8px 12px !important;
+    gap: 7px !important;
+    overflow-x: hidden !important;
+    overflow-y: auto !important;
+  }
+
+  body.word-mode .word-experience .word-play-header {
+    position: relative !important;
+    width: calc(100vw - 16px) !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: 42px minmax(58px, 1fr) 72px 36px 38px !important;
+    grid-template-rows: 44px !important;
+    align-items: center !important;
+    justify-items: center !important;
+    gap: 4px !important;
+  }
+
+  body.word-mode .word-experience .word-play-header [data-word-level-title] {
+    display: none !important;
+  }
+
+  body.word-mode .word-experience .word-play-header .word-back-button,
+  body.word-mode .word-experience .word-hearts,
+  body.word-mode .word-experience .word-progress-pill,
+  body.word-mode .word-experience .word-hint-button,
+  body.word-mode .word-experience .word-pause-button {
+    position: relative !important;
+    inset: auto !important;
+    grid-row: 1 !important;
+    margin: 0 !important;
+    transform: none !important;
+  }
+
+  body.word-mode .word-experience .word-play-header .word-back-button {
+    grid-column: 1 !important;
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 31px !important;
+  }
+
+  body.word-mode .word-experience .word-hearts {
+    grid-column: 2 !important;
+    width: max-content !important;
+    font-size: clamp(14px, 4vw, 17px) !important;
+    letter-spacing: 1px !important;
+  }
+
+  body.word-mode .word-experience .word-progress-pill {
+    grid-column: 3 !important;
+    min-width: 68px !important;
+    padding: 4px 6px !important;
+    border-width: 2px !important;
+    font-size: 13px !important;
+  }
+
+  body.word-mode .word-experience .word-hint-button {
+    grid-column: 4 !important;
+    width: 34px !important;
+    height: 34px !important;
+    font-size: 14px !important;
+  }
+
+  body.word-mode .word-experience .word-pause-button {
+    grid-column: 5 !important;
+    width: 36px !important;
+    height: 36px !important;
+    font-size: 16px !important;
+  }
+
+  body.word-mode .word-experience .word-question-card {
+    width: min(88vw, 350px) !important;
+    height: clamp(198px, 29svh, 250px) !important;
+    min-height: 198px !important;
+    max-height: 250px !important;
+  }
+
+  body.word-mode .word-experience .word-question-card img {
+    width: min(64vw, 245px) !important;
+    height: min(22svh, 185px) !important;
+  }
+
+  body.word-mode .word-experience .word-choice-row {
+    width: calc(100vw - 18px) !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(3, minmax(48px, auto)) !important;
+    gap: 8px 7px !important;
+    margin: 2px auto 8px !important;
+    overflow: visible !important;
+  }
+
+  body.word-mode .word-experience .word-choice {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    padding: 5px 4px !important;
+    border-width: 3px !important;
+    border-radius: 14px !important;
+    font-size: clamp(14px, 4.2vw, 18px) !important;
+    white-space: normal !important;
+    overflow-wrap: anywhere !important;
+  }
+}
+
+@media (max-width: 370px) {
+  body.word-mode .word-experience .word-play-header {
+    grid-template-columns: 39px minmax(50px, 1fr) 65px 32px 34px !important;
+    gap: 3px !important;
+  }
+  body.word-mode .word-experience .word-play-header .word-back-button { width: 37px !important; height: 37px !important; }
+  body.word-mode .word-experience .word-progress-pill { min-width: 61px !important; padding-inline: 4px !important; font-size: 12px !important; }
+  body.word-mode .word-experience .word-hint-button { width: 31px !important; height: 31px !important; }
+  body.word-mode .word-experience .word-pause-button { width: 33px !important; height: 33px !important; }
+}
+
+/* Final launcher fix: show the complete 01–18 collection in one scrollable grid. */
+html body.launcher-active .start-screen.launcher-screen {
+  position: fixed !important;
+  inset: 0 !important;
+  display: block !important;
+  width: 100vw !important;
+  height: auto !important;
+  min-height: 100dvh !important;
+  max-height: none !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-bottom: 32px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .launcher-panel {
+  display: block !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  margin-bottom: 32px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-grid {
+  display: grid !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  overflow: visible !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-template-rows: none !important;
+  grid-auto-rows: minmax(132px, auto) !important;
+  align-content: start !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card {
+  display: grid !important;
+  visibility: visible !important;
+  height: auto !important;
+  min-height: 132px !important;
+  max-height: none !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10) {
+  display: grid !important;
+  visibility: visible !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(13) { --card-accent: #b148de; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(14) { --card-accent: #7a63e9; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(15) { --card-accent: #ef7b25; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(16) { --card-accent: #18a9b8; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(17) { --card-accent: #e54b32; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(18) { --card-accent: #54b52e; }
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen {
+    padding-bottom: 22px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    grid-auto-rows: minmax(122px, auto) !important;
+    gap: 7px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card {
+    min-height: 122px !important;
+  }
+}
+
+/* Final card repair: give Games 10–18 the same full image-first structure as 01–09. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) {
+  box-sizing: border-box !important;
+  height: 100% !important;
+  min-height: 132px !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: minmax(0, 1fr) 40px !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  padding: 5px !important;
+  gap: 5px !important;
+  background: #fffbea !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .game-number {
+  position: absolute !important;
+  top: 5px !important;
+  left: 5px !important;
+  z-index: 5 !important;
+  grid-row: auto !important;
+  margin: 0 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .new-art-scene {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  border-radius: 16px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > strong {
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 40px !important;
+  margin: 0 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) .new-art-scene img {
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) {
+    min-height: 122px !important;
+    grid-template-rows: minmax(0, 1fr) 34px !important;
+    gap: 3px !important;
+    padding: 4px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .game-number {
+    top: 4px !important;
+    left: 4px !important;
+    width: 33px !important;
+    height: 33px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > .new-art-scene {
+    border-radius: 12px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+10):nth-child(-n+18) > strong {
+    min-height: 34px !important;
+    border-radius: 12px !important;
+  }
+}
+
+/* Game 10 uses the supplied finished memory-match artwork. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(10) > .memory-scene-reference {
+  display: block !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #d9f5ff !important;
+  box-shadow: inset 0 2px 8px #fff8 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(10) > .memory-scene-reference > .reference-card-image {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 !important;
+  border-radius: 14px;
+  transform: scale(1.12);
+  transform-origin: center center;
+}
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(10) > .memory-scene-reference > .reference-card-image {
+    border-radius: 10px;
+    transform: scale(1.1);
+  }
+}
+
+/* Games 11–18 use the supplied finished reference artwork. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+11):nth-child(-n+18) > .reference-scene {
+  display: block !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: #d9f5ff !important;
+  box-shadow: inset 0 2px 8px #fff8 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+11):nth-child(-n+18) > .reference-scene > .reference-card-image {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  margin: 0 !important;
+  border-radius: 14px;
+}
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+11):nth-child(-n+18) > .reference-scene > .reference-card-image {
+    border-radius: 10px;
+  }
+}
+
+/* Games 19–27: same compact, image-first card language as Games 10–18. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) {
+  --card-accent: #f08a16;
+  box-sizing: border-box !important;
+  position: relative !important;
+  height: 100% !important;
+  min-height: 132px !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: minmax(0, 1fr) 40px !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 5px !important;
+  padding: 5px !important;
+  overflow: hidden !important;
+  border: 4px solid #fff !important;
+  border-radius: 24px !important;
+  background: #fffbea !important;
+  box-shadow: 0 7px 0 var(--card-accent), 0 12px 20px #2e562f70 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(19) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(20) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(21) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(22) { --card-accent:#1a9eda; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(23) { --card-accent:#f4a51c; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(24) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(25) { --card-accent:#df3d5f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(26) { --card-accent:#6656d9; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(27) { --card-accent:#1aa8b1; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > .game-number {
+  position: absolute !important;
+  top: 5px !important;
+  left: 5px !important;
+  z-index: 5 !important;
+  grid-row: auto !important;
+  margin: 0 !important;
+  width: 46px !important;
+  height: 46px !important;
+  border: 3px solid #fff !important;
+  border-radius: 50% !important;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--card-accent), #fff 48%), var(--card-accent)) !important;
+  color: #fff !important;
+  box-shadow: 0 4px 0 var(--card-accent), 0 7px 12px #55350f4d !important;
+  font-size: 23px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > .new-art-scene {
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  margin: 0 !important;
+  padding: 7px !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+  background: linear-gradient(145deg, #f6fdff, #c3efff) !important;
+  box-shadow: inset 0 3px 0 #fff, inset 0 -4px 0 #75c4df, 0 3px 0 #b26a1c !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > strong {
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  min-height: 40px !important;
+  margin: 0 !important;
+  padding: 4px 7px !important;
+  border-radius: 14px !important;
+  background: linear-gradient(145deg, #ffb24d, var(--card-accent)) !important;
+  background: linear-gradient(145deg, color-mix(in srgb, var(--card-accent), #fff 12%), var(--card-accent)) !important;
+  color: #fff !important;
+  box-shadow: inset 0 3px #ffffff5c, 0 4px 0 #71320f !important;
+  box-shadow: inset 0 3px #ffffff5c, 0 4px 0 color-mix(in srgb, var(--card-accent), #35120d 28%) !important;
+  font-size: clamp(12px, 1.45vw, 19px) !important;
+  line-height: 1.05 !important;
+  text-align: center !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > span:last-child { display:none !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) .new-art-scene img {
+  max-width: 100% !important;
+  max-height: 100% !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen .future-art { position: relative; }
+html body.launcher-active .start-screen.launcher-screen .future-art::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  border: 2px solid #fff8;
+  border-radius: 12px;
+  pointer-events: none;
+}
+html body.launcher-active .start-screen.launcher-screen .shape-card {
+  display: grid !important;
+  grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  grid-template-rows: repeat(2, minmax(0, 1fr)) !important;
+  place-items: center !important;
+  gap: 5px !important;
+  background: radial-gradient(circle at 25% 25%, #fff, #e4d7ff 62%, #b493f2) !important;
+}
+html body.launcher-active .start-screen.launcher-screen .shape-icon {
+  width: clamp(25px, 5vw, 58px);
+  height: clamp(25px, 5vw, 58px);
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: clamp(19px, 3.5vw, 39px);
+  text-shadow: 0 3px 0 #543294, 0 4px 8px #35206b66;
+  filter: drop-shadow(0 4px 0 #ffffff);
+}
+html body.launcher-active .start-screen.launcher-screen .shape-icon.circle { border-radius:50%; background:#ef4c91; }
+html body.launcher-active .start-screen.launcher-screen .shape-icon.triangle { color:#ffdb50; }
+html body.launcher-active .start-screen.launcher-screen .shape-icon.square { border-radius:8px; background:#36b9ed; }
+html body.launcher-active .start-screen.launcher-screen .shape-icon.star { color:#ffad22; }
+
+html body.launcher-active .start-screen.launcher-screen .color-card {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  grid-template-rows: 1fr !important;
+  place-items: end center !important;
+  gap: 4px !important;
+  padding: 12px 8px 8px !important;
+  background: linear-gradient(#baf4ff, #64c9e8) !important;
+}
+html body.launcher-active .start-screen.launcher-screen .color-basket {
+  position: relative;
+  width: 84%;
+  height: 55%;
+  min-height: 26px;
+  border: 3px solid #fff;
+  border-radius: 8px 8px 13px 13px;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  font-size: clamp(9px, 1.2vw, 15px);
+  font-weight: 1000;
+  text-shadow: 0 2px #6c2f17;
+  box-shadow: inset 0 3px #fff8, 0 4px 0 #7a3a19;
+}
+html body.launcher-active .start-screen.launcher-screen .color-basket::before { content:""; position:absolute; left:-6%; right:-6%; top:-13px; height:13px; border-radius:50%; background:inherit; border:3px solid #fff; }
+html body.launcher-active .start-screen.launcher-screen .color-basket.red { background:#f54e54; }
+html body.launcher-active .start-screen.launcher-screen .color-basket.yellow { background:#ffbf25; }
+html body.launcher-active .start-screen.launcher-screen .color-basket.blue { background:#319dea; }
+html body.launcher-active .start-screen.launcher-screen .color-item { position:absolute; top:12%; font-size:clamp(17px, 3vw, 32px); filter:drop-shadow(0 3px 2px #55350f55); }
+html body.launcher-active .start-screen.launcher-screen .color-item.apple { left:18%; }
+html body.launcher-active .start-screen.launcher-screen .color-item.banana { left:48%; }
+html body.launcher-active .start-screen.launcher-screen .color-item.fish { right:14%; }
+html body.launcher-active .start-screen.launcher-screen .color-card > b { position:absolute; left:50%; top:9%; transform:translateX(-50%); color:#0b6591; font-size:clamp(8px,1.3vw,14px); text-shadow:0 1px #fff; white-space:nowrap; }
+
+html body.launcher-active .start-screen.launcher-screen .future-memory-card { display:grid !important; grid-template-columns:repeat(3,1fr) !important; grid-template-rows:repeat(2,1fr) !important; gap:5px !important; place-items:center !important; padding:10px !important; background:linear-gradient(145deg,#c9a5ff,#7e49d9) !important; }
+html body.launcher-active .start-screen.launcher-screen .future-memory-card .mini-memory-tile { width:100%; height:100%; display:grid; place-items:center; border:3px solid #fff; border-radius:8px; background:linear-gradient(145deg,#f1c5ff,#8d43d4); color:#fff; font-size:clamp(14px,3.2vw,32px); font-weight:1000; box-shadow:inset 0 2px #fff8,0 3px 0 #56218e; }
+html body.launcher-active .start-screen.launcher-screen .future-memory-card .mini-memory-tile:nth-child(2n) { background:linear-gradient(145deg,#fff2d5,#efa945); color:#a44d14; }
+
+html body.launcher-active .start-screen.launcher-screen .animal-audio-card { display:grid !important; grid-template-columns:repeat(2,1fr) !important; grid-template-rows:repeat(2,1fr) !important; gap:4px !important; padding:8px !important; background:linear-gradient(145deg,#d6f8ff,#64c8ea) !important; }
+html body.launcher-active .start-screen.launcher-screen .animal-audio-card img { width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 3px 2px #55350f45); }
+html body.launcher-active .start-screen.launcher-screen .animal-audio-card .speaker-glyph { position:absolute; right:10px; bottom:8px; z-index:2; display:grid; place-items:center; width:28px; height:28px; border:3px solid #fff; border-radius:50%; background:#35aee9; color:#fff; font-size:15px; box-shadow:0 3px 0 #126c9f; }
+
+html body.launcher-active .start-screen.launcher-screen .count-card { display:flex !important; align-items:center !important; justify-content:center !important; gap:clamp(4px,1.2vw,12px) !important; padding:8px !important; background:linear-gradient(145deg,#fff9bd,#ffd34e) !important; }
+html body.launcher-active .start-screen.launcher-screen .count-card .count-object { font-size:clamp(20px,4.2vw,45px); filter:drop-shadow(0 4px 2px #8e5a0d55); }
+html body.launcher-active .start-screen.launcher-screen .count-card .count-number { position:absolute; right:10%; bottom:12%; display:grid; place-items:center; width:30px; height:30px; border:3px solid #fff; border-radius:50%; background:#eb4a78; color:#fff; font-size:16px; font-weight:1000; box-shadow:0 3px 0 #9e2853; }
+html body.launcher-active .start-screen.launcher-screen .count-card .count-label { position:absolute; left:50%; bottom:7%; transform:translateX(-50%); color:#7d3d0f; font-size:clamp(7px,1.2vw,13px); font-weight:1000; white-space:nowrap; }
+
+html body.launcher-active .start-screen.launcher-screen .jigsaw-card { display:grid !important; grid-template-columns:repeat(2,1fr) !important; grid-template-rows:repeat(2,1fr) !important; gap:4px !important; padding:8px !important; background:linear-gradient(145deg,#fff, #ffe29a) !important; }
+html body.launcher-active .start-screen.launcher-screen .jigsaw-card img { width:100%; height:100%; object-fit:contain; grid-column:1 / -1; grid-row:1 / -1; opacity:.9; filter:drop-shadow(0 3px 2px #55350f44); }
+html body.launcher-active .start-screen.launcher-screen .jigsaw-card .puzzle-star { position:absolute; right:10%; top:16%; color:#ffc82d; font-size:clamp(18px,3vw,34px); text-shadow:0 2px #a56113; }
+html body.launcher-active .start-screen.launcher-screen .jigsaw-card .puzzle-piece { position:absolute; left:10%; bottom:10%; font-size:clamp(24px,4vw,42px); filter:drop-shadow(0 3px 2px #55350f55); }
+
+html body.launcher-active .start-screen.launcher-screen .difference-card { display:grid !important; grid-template-columns:repeat(2,1fr) !important; gap:4px !important; padding:8px !important; background:linear-gradient(145deg,#fff,#ffd6ea) !important; }
+html body.launcher-active .start-screen.launcher-screen .difference-card .difference-pane { position:relative; width:100%; height:100%; display:grid; place-items:center; border:3px solid #fff; border-radius:9px; overflow:hidden; background:#e5f7ff; }
+html body.launcher-active .start-screen.launcher-screen .difference-card img { width:100%; height:100%; object-fit:contain; }
+html body.launcher-active .start-screen.launcher-screen .difference-card .difference-pane:last-child::after { content:"★"; position:absolute; right:8%; top:9%; color:#f54c69; font-size:clamp(13px,2.5vw,27px); text-shadow:0 2px #8d1d3b; }
+
+html body.launcher-active .start-screen.launcher-screen .shadow-card { display:grid !important; grid-template-columns:1.15fr .85fr !important; gap:6px !important; padding:8px !important; background:linear-gradient(145deg,#f6e7ff,#b680ec) !important; }
+html body.launcher-active .start-screen.launcher-screen .shadow-card .shadow-color { width:100%; height:100%; object-fit:contain; filter:drop-shadow(0 3px 2px #55350f55); }
+html body.launcher-active .start-screen.launcher-screen .shadow-card .shadow-question { position:absolute; left:67%; top:10%; color:#fff; font-size:clamp(20px,4vw,42px); font-weight:1000; text-shadow:0 3px #4a1e7a; }
+html body.launcher-active .start-screen.launcher-screen .shadow-card .shadow-options { position:absolute; right:7%; bottom:12%; display:grid; grid-template-columns:repeat(2,1fr); gap:4px; place-items:center; width:34%; }
+html body.launcher-active .start-screen.launcher-screen .shadow-card .shadow-options span { width:clamp(18px,4vw,38px); aspect-ratio:1; border-radius:50%; background:#352742; box-shadow:inset 0 3px #fff3,0 3px #1a1025; }
+
+html body.launcher-active .start-screen.launcher-screen .maze-card { display:grid !important; grid-template-columns:1fr .62fr !important; gap:6px !important; padding:8px !important; background:linear-gradient(145deg,#d7f9ff,#63c6dc) !important; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-mini-grid { display:grid; grid-template-columns:repeat(5,1fr); grid-template-rows:repeat(5,1fr); gap:2px; padding:4px; border:3px solid #fff; border-radius:10px; background:#58b04c; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-mini-grid span { border-radius:2px; background:#d5f398; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-mini-grid span.wall { background:#277446; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-mini-grid span.player { background:#ffd66b; font-size:clamp(9px,2.3vw,22px); display:grid; place-items:center; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-mini-grid span.goal { background:#ffe16b; font-size:clamp(9px,2.3vw,22px); display:grid; place-items:center; }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-treasure { display:grid; place-items:center; font-size:clamp(22px,5vw,50px); filter:drop-shadow(0 4px 2px #55350f55); }
+html body.launcher-active .start-screen.launcher-screen .maze-card .maze-explorer { display:none; }
+
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) {
+    min-height: 122px !important;
+    grid-template-rows: minmax(0, 1fr) 34px !important;
+    gap: 3px !important;
+    padding: 4px !important;
+    border-radius: 18px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > .game-number { top:4px !important; left:4px !important; width:33px !important; height:33px !important; font-size:17px !important; }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > .new-art-scene { padding:4px !important; border-radius:12px !important; }
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+19):nth-child(-n+27) > strong { min-height:34px !important; border-radius:11px !important; font-size:clamp(9px,2.5vw,13px) !important; }
+  html body.launcher-active .start-screen.launcher-screen .future-art::after { inset:4px; border-radius:9px; }
+  html body.launcher-active .start-screen.launcher-screen .color-card { padding:7px 4px 5px !important; }
+  html body.launcher-active .start-screen.launcher-screen .color-basket { width:86%; height:50%; font-size:8px; }
+  html body.launcher-active .start-screen.launcher-screen .color-basket::before { top:-9px; height:9px; border-width:2px; }
+  html body.launcher-active .start-screen.launcher-screen .animal-audio-card .speaker-glyph { right:5px; bottom:5px; width:22px; height:22px; border-width:2px; font-size:12px; }
+}
+
+/* Shared premium number badge for Games 10+ and all future launcher cards. */
+html body.launcher-active .start-screen.launcher-screen .game-card.game-card.game-card.game-card:nth-child(n+10) > .game-number {
+  --badge-color: var(--card-accent, #2b9fe8);
+  position: absolute !important;
+  top: clamp(5px, 1vh, 12px) !important;
+  left: clamp(5px, 0.8vw, 12px) !important;
+  z-index: 8 !important;
+  display: grid !important;
+  place-items: center !important;
+  box-sizing: border-box !important;
+  width: clamp(33px, 4.8vh, 48px) !important;
+  height: clamp(33px, 4.8vh, 48px) !important;
+  aspect-ratio: 1 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  isolation: isolate !important;
+  border: 3px solid #fff !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  background: var(--badge-color) !important;
+  background:
+    radial-gradient(ellipse at 30% 18%, rgba(255,255,255,.82) 0 8%, rgba(255,255,255,.28) 9% 17%, transparent 30%),
+    linear-gradient(145deg, color-mix(in srgb, var(--badge-color), #fff 50%), var(--badge-color) 55%, color-mix(in srgb, var(--badge-color), #000 38%)) !important;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb, var(--badge-color), #fff 56%),
+    inset 0 3px 0 rgba(255,255,255,.68),
+    inset 0 -4px 0 rgba(0,0,0,.2),
+    0 4px 0 color-mix(in srgb, var(--badge-color), #000 42%),
+    0 8px 13px rgba(35,70,86,.38) !important;
+  font: 1000 clamp(15px, 2.4vh, 22px)/1 "Trebuchet MS", Arial, sans-serif !important;
+  letter-spacing: -.04em !important;
+  text-align: center !important;
+  text-shadow: 0 2px 0 rgba(0,0,0,.24), 0 0 2px rgba(255,255,255,.24) !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card.game-card.game-card.game-card:nth-child(n+10) > .game-number::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 9%;
+  top: 7%;
+  width: 78%;
+  height: 37%;
+  border-radius: 50%;
+  background: linear-gradient(180deg, rgba(255,255,255,.54), rgba(255,255,255,0));
+  transform: rotate(-18deg);
+  pointer-events: none;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card.game-card.game-card.game-card:nth-child(n+10) > .game-number::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 3px;
+  border: 1px solid rgba(255,255,255,.46);
+  border-radius: 50%;
+  box-shadow: inset 0 0 0 1px rgba(0,0,0,.12);
+  pointer-events: none;
+}
+
+/* Games 28+ keep the same image-first card proportions and theme rotation. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) {
+  --card-accent: #ed3d78;
+  box-sizing: border-box !important;
+  position: relative !important;
+  height: 100% !important;
+  min-height: 132px !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: minmax(0, 1fr) 40px !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  gap: 5px !important;
+  padding: 5px !important;
+  overflow: hidden !important;
+  border: 4px solid #fff !important;
+  border-radius: 24px !important;
+  background: #fffbea !important;
+  box-shadow: 0 7px 0 var(--card-accent), 0 12px 20px #2e562f70 !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(28) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(29) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(30) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(31) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(32) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(33) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(34) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(35) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(36) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .game-number { position:absolute !important; top:5px !important; left:5px !important; z-index:8 !important; margin:0 !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .new-art-scene {
+  grid-column:1 !important; grid-row:1 !important; align-self:stretch !important; justify-self:stretch !important;
+  width:100% !important; height:auto !important; min-height:0 !important; margin:0 !important; padding:7px !important;
+  border:0 !important; border-radius:16px !important; overflow:hidden !important;
+  background:linear-gradient(145deg,#f6fdff,#c3efff) !important;
+  box-shadow:inset 0 3px #fff,inset 0 -4px #75c4df,0 3px #b26a1c !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .new-art-scene > .reference-card-image {
+  display:block !important; width:100% !important; height:100% !important; max-width:none !important; max-height:none !important; object-fit:cover !important; object-position:center !important; margin:0 !important; border-radius:12px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > strong {
+  grid-column:1 !important; grid-row:2 !important; align-self:stretch !important; justify-self:stretch !important; width:100% !important;
+  min-height:40px !important; margin:0 !important; padding:4px 7px !important; border-radius:14px !important;
+  background:linear-gradient(145deg,color-mix(in srgb,var(--card-accent),#fff 12%),var(--card-accent)) !important; color:#fff !important;
+  box-shadow:inset 0 3px #ffffff5c,0 4px 0 color-mix(in srgb,var(--card-accent),#35120d 28%) !important;
+  font-size:clamp(12px,1.45vw,19px) !important; line-height:1.05 !important; text-align:center !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > span:last-child { display:none !important; }
+@media(max-width:600px){
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28){min-height:122px !important;grid-template-rows:minmax(0,1fr) 34px !important;gap:3px !important;padding:4px !important;border-radius:18px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .game-number{top:4px !important;left:4px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .new-art-scene{padding:4px !important;border-radius:12px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > .new-art-scene > .reference-card-image{border-radius:9px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+28) > strong{min-height:34px !important;border-radius:11px !important;font-size:clamp(9px,2.5vw,13px) !important}
+}
+
+/* Games 37–45 continue the same polished image-first card system. */
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(37) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(38) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(39) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(40) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(41) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(42) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(43) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(44) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(45) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(46) { --card-accent:#16a6b8; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(47) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(48) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(49) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(50) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(51) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(52) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(53) { --card-accent:#d59a13; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(54) { --card-accent:#16a6b8; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(55) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(56) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(57) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(58) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(59) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(60) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(61) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(62) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(63) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(64) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(65) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(66) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(67) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(68) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(69) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(70) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(71) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(72) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(73) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(74) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(75) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(76) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(77) { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(78) { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(79) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(80) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(81) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="tamil-letter-builder"] { --card-accent:#d9368d; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="english-tamil-vocabulary-quest"] { --card-accent:#ee8420; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="home-objects-detective"] { --card-accent:#7548d2; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="hospital-tools-mission"] { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="school-supplies-quest"] { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="domestic-wild-animal-sort"] { --card-accent:#4baa2f; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="color-the-bird"] { --card-accent:#e52350; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="vehicle-sound-match"] { --card-accent:#13a4c7; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="fruit-basket-sort"] { --card-accent:#e6a01e; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > .game-number { --badge-color:var(--card-accent,#2b9fe8); }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > .new-art-scene { background:linear-gradient(145deg,#f9fdff,#c9f1ff) !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="tamil-letter-builder"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="english-tamil-vocabulary-quest"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="home-objects-detective"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="hospital-tools-mission"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="school-supplies-quest"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="domestic-wild-animal-sort"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="color-the-bird"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="vehicle-sound-match"] > .new-art-scene > .reference-card-image,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="fruit-basket-sort"] > .new-art-scene > .reference-card-image { display:block !important; width:100% !important; height:100% !important; max-width:none !important; max-height:none !important; object-fit:cover !important; object-position:center !important; margin:0 !important; border-radius:12px !important; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > strong { font-size:clamp(11px,1.38vw,18px) !important; }
+@media(max-width:600px){
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37){min-height:122px !important;grid-template-rows:minmax(0,1fr) 34px !important;gap:3px !important;padding:4px !important;border-radius:18px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > .game-number{top:4px !important;left:4px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > .new-art-scene{padding:4px !important;border-radius:12px !important}
+  html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(n+37) > strong{min-height:34px !important;border-radius:11px !important;font-size:clamp(8px,2.35vw,12px) !important}
+}
+
+/* Launcher grid columns only. Card artwork and Game 08 styling stay unchanged. */
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen {
+  height: auto !important;
+  min-height: 100svh !important;
+  max-height: none !important;
+  overflow-x: hidden !important;
+  overflow-y: auto !important;
+}
+
+
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-panel.launcher-panel {
+  flex: 0 0 auto !important;
+  width: min(100%, 1380px) !important;
+  max-width: 1380px !important;
+  height: auto !important;
+  max-height: none !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+
+html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .game-grid.game-grid {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: none !important;
+  grid-template-columns: repeat(5, minmax(0, 1fr)) !important;
+  grid-template-rows: none !important;
+  grid-auto-rows: auto !important;
+  gap: clamp(12px, 1.35vw, 20px) !important;
+  align-content: start !important;
+  overflow: visible !important;
+  box-sizing: border-box !important;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-panel.launcher-panel {
+    width: 100% !important;
+  }
+
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .game-grid.game-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+    gap: clamp(10px, 1.4vw, 16px) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-panel.launcher-panel {
+    width: 100% !important;
+  }
+
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .game-grid.game-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: clamp(5px, 1.6vw, 8px) !important;
+  }
+}
+
+/* Absolute-last Game 01 phone lock: prevent legacy rules from shifting the HUD or answers. */
+@media (max-width: 600px) {
+  html body.word-mode .word-experience .word-play-view.word-play-view {
+    padding: 70px 8px 14px !important;
+    gap: 7px !important;
+    overflow-x: clip !important;
+    overflow-y: auto !important;
+  }
+
+  html body.word-mode .word-experience .word-play-header.word-play-header {
+    position: relative !important;
+    inset: auto !important;
+    width: calc(100vw - 16px) !important;
+    height: 46px !important;
+    min-height: 46px !important;
+    padding: 0 !important;
+    display: grid !important;
+    grid-template-columns: 42px minmax(58px, 1fr) 72px 36px 38px !important;
+    grid-template-rows: 44px !important;
+    align-items: center !important;
+    justify-items: center !important;
+    gap: 4px !important;
+  }
+
+  html body.word-mode .word-experience .word-play-header [data-word-level-title] {
+    display: none !important;
+  }
+
+  html body.word-mode .word-experience .word-play-header :is(.word-back-button,.word-hearts,.word-progress-pill,.word-hint-button,.word-pause-button) {
+    position: relative !important;
+    inset: auto !important;
+    top: auto !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    grid-row: 1 !important;
+    margin: 0 !important;
+    transform: none !important;
+    visibility: visible !important;
+  }
+
+  html body.word-mode .word-experience .word-play-header .word-back-button { grid-column: 1 !important; }
+  html body.word-mode .word-experience .word-play-header .word-hearts { grid-column: 2 !important; width: max-content !important; }
+  html body.word-mode .word-experience .word-play-header .word-progress-pill { grid-column: 3 !important; min-width: 68px !important; }
+  html body.word-mode .word-experience .word-play-header .word-hint-button { grid-column: 4 !important; display: grid !important; place-items: center !important; }
+  html body.word-mode .word-experience .word-play-header .word-pause-button { grid-column: 5 !important; display: grid !important; place-items: center !important; }
+
+  html body.word-mode .word-experience .word-question-card.word-question-card {
+    width: min(88vw, 350px) !important;
+    height: clamp(198px, 29svh, 250px) !important;
+    min-height: 198px !important;
+    max-height: 250px !important;
+  }
+
+  html body.word-mode .word-experience .word-choice-row.word-choice-row {
+    width: calc(100vw - 18px) !important;
+    display: grid !important;
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    grid-template-rows: repeat(3, minmax(48px, auto)) !important;
+    gap: 8px 7px !important;
+    margin: 2px auto 8px !important;
+    overflow: visible !important;
+  }
+
+  html body.word-mode .word-experience .word-choice-row .word-choice {
+    width: 100% !important;
+    min-width: 0 !important;
+    min-height: 48px !important;
+    margin: 0 !important;
+    font-size: clamp(14px, 4.2vw, 18px) !important;
+  }
+}
+
+/* Homepage hanging logo — mobile fit correction. Desktop rules remain intact. */
+@media (max-width:600px) {
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-topbar {
+    grid-template-columns:46px minmax(0,1fr) 46px!important;
+    gap:5px!important;
+    align-items:start!important;
+    flex:0 0 clamp(100px,26vw,126px)!important;
+    height:clamp(100px,26vw,126px)!important;
+    min-height:clamp(100px,26vw,126px)!important;
+    overflow:visible!important;
+  }
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-title-stack {
+    width:100%!important;
+    height:auto!important;
+    min-height:0!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+  }
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-brand-board {
+    width:100%!important;
+    max-width:340px!important;
+    height:auto!important;
+    min-height:0!important;
+    aspect-ratio:2103 / 748!important;
+    margin:0 auto!important;
+    padding:0!important;
+    transform:translateY(0)!important;
+    background-position:center top!important;
+    background-size:contain!important;
+    background-repeat:no-repeat!important;
+  }
+}
+
+@media (max-width:380px) {
+  html body.launcher-active:not(.word-mode) .start-screen.launcher-screen .launcher-topbar {
+    grid-template-columns:43px minmax(0,1fr) 43px!important;
+    gap:3px!important;
+  }
+}
+
+/* Compact, balanced Settings actions. */
+.launcher-settings-close {
+  top:12px;
+  right:12px;
+  width:42px;
+  height:42px;
+  display:grid;
+  place-items:center;
+  box-sizing:border-box;
+  padding:0 0 2px;
+  margin:0;
+  line-height:1;
+  text-align:center;
+}
+.launcher-settings-done {
+  width:min(168px,58%);
+  min-width:0;
+  box-sizing:border-box;
+  margin:18px auto 0;
+  padding:9px 20px;
+  text-align:center;
+}
+@media(max-width:420px) {
+  .launcher-settings-close { top:9px; right:9px; width:38px; height:38px; font-size:25px; }
+  .launcher-settings-done { width:min(150px,62%); padding:8px 16px; font-size:18px; }
+}
+
+/* Games 24–27: fill the existing image window without the padded blue under-strip. */
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"],
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] {
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: auto 40px !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"] > .new-art-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"] > .new-art-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"] > .new-art-scene,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] > .new-art-scene {
+  display: block !important;
+  box-sizing: border-box !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  aspect-ratio: 4 / 3 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  overflow: hidden !important;
+}
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"] > .new-art-scene > img,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"] > .new-art-scene > img,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"] > .new-art-scene > img,
+html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] > .new-art-scene > img {
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 12px !important;
+}
+@media (max-width: 600px) {
+  html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="jigsaw-puzzle"],
+  html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="find-difference"],
+  html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="shadow-match"],
+  html body.launcher-active .start-screen.launcher-screen .game-card[data-game-id="maze-adventure"] {
+    grid-template-rows: auto 34px !important;
+  }
+}
+
+/* Games 01–90: one consistent responsive card geometry. */
+html body.launcher-active .start-screen.launcher-screen .game-grid.game-grid {
+  align-items: start !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card {
+  box-sizing: border-box !important;
+  position: relative !important;
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) !important;
+  grid-template-rows: auto 48px !important;
+  align-self: start !important;
+  align-items: stretch !important;
+  justify-items: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 5px !important;
+  gap: 5px !important;
+  overflow: hidden !important;
+  border: 4px solid #fff !important;
+  border-radius: 24px !important;
+  background: #fffbea !important;
+  box-shadow:
+    inset 0 3px 0 rgba(255,255,255,.72),
+    0 7px 0 var(--card-accent, #2b9fe8),
+    0 12px 20px rgba(46,86,47,.32) !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(1) { --card-accent:#35aa36; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(2) { --card-accent:#f08a16; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(3) { --card-accent:#7a45df; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(4) { --card-accent:#168cdb; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(5) { --card-accent:#ed3d78; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(6) { --card-accent:#16a6b8; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(7) { --card-accent:#e52b73; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(8) { --card-accent:#f48a0d; }
+html body.launcher-active .start-screen.launcher-screen .game-card:nth-child(9) { --card-accent:#e6a01e; }
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card > .game-art.game-art {
+  box-sizing: border-box !important;
+  position: relative !important;
+  inset: auto !important;
+  grid-column: 1 !important;
+  grid-row: 1 !important;
+  display: block !important;
+  align-self: start !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  aspect-ratio: 4 / 3 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 0 !important;
+  border-radius: 16px !important;
+  outline: 0 !important;
+  background: linear-gradient(145deg,#f6fdff,#c3efff) !important;
+  box-shadow: inset 0 3px #fff, inset 0 -4px #75c4df, 0 3px #b26a1c !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card > .game-art.game-art > img {
+  position: static !important;
+  inset: auto !important;
+  display: block !important;
+  width: 100% !important;
+  height: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  object-fit: cover !important;
+  object-position: center center !important;
+  transform: none !important;
+  border-radius: 13px !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card > strong {
+  box-sizing: border-box !important;
+  grid-column: 1 !important;
+  grid-row: 2 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  align-self: stretch !important;
+  justify-self: stretch !important;
+  width: 100% !important;
+  height: 48px !important;
+  min-width: 0 !important;
+  min-height: 48px !important;
+  max-height: 48px !important;
+  margin: 0 !important;
+  padding: 4px 8px !important;
+  overflow: hidden !important;
+  border-radius: 14px !important;
+  color: #fff !important;
+  background: linear-gradient(145deg,
+    color-mix(in srgb,var(--card-accent, #2b9fe8),#fff 12%),
+    var(--card-accent, #2b9fe8)) !important;
+  box-shadow:
+    inset 0 3px rgba(255,255,255,.36),
+    0 4px 0 color-mix(in srgb,var(--card-accent, #2b9fe8),#35120d 28%) !important;
+  font-family: "Trebuchet MS", Arial, sans-serif !important;
+  font-size: clamp(12px,1.25vw,18px) !important;
+  font-weight: 1000 !important;
+  line-height: 1 !important;
+  text-align: center !important;
+  text-wrap: balance !important;
+  overflow-wrap: anywhere !important;
+  white-space: normal !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card > span:last-child {
+  display: none !important;
+}
+
+html body.launcher-active .start-screen.launcher-screen
+  .game-card.game-card.game-card.game-card > .game-number {
+  --badge-color: var(--card-accent, #2b9fe8);
+  box-sizing: border-box !important;
+  position: absolute !important;
+  top: 7px !important;
+  left: 7px !important;
+  z-index: 10 !important;
+  display: grid !important;
+  place-items: center !important;
+  width: 46px !important;
+  height: 46px !important;
+  min-width: 46px !important;
+  min-height: 46px !important;
+  aspect-ratio: 1 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  overflow: hidden !important;
+  border: 3px solid #fff !important;
+  border-radius: 50% !important;
+  color: #fff !important;
+  background:
+    radial-gradient(ellipse at 30% 18%,rgba(255,255,255,.82) 0 8%,rgba(255,255,255,.28) 9% 17%,transparent 30%),
+    linear-gradient(145deg,color-mix(in srgb,var(--badge-color),#fff 50%),var(--badge-color) 55%,color-mix(in srgb,var(--badge-color),#000 38%)) !important;
+  box-shadow:
+    0 0 0 3px color-mix(in srgb,var(--badge-color),#fff 56%),
+    inset 0 3px 0 rgba(255,255,255,.68),
+    inset 0 -4px 0 rgba(0,0,0,.2),
+    0 4px 0 color-mix(in srgb,var(--badge-color),#000 42%),
+    0 8px 13px rgba(35,70,86,.38) !important;
+  font: 1000 21px/1 "Trebuchet MS",Arial,sans-serif !important;
+  letter-spacing: -.04em !important;
+  text-align: center !important;
+  text-shadow: 0 2px rgba(0,0,0,.24) !important;
+}
+
+@media (min-width: 768px) and (max-width: 1199px) {
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card {
+    grid-template-rows: auto 44px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card > strong {
+    height: 44px !important;
+    min-height: 44px !important;
+    max-height: 44px !important;
+    padding: 3px 6px !important;
+    font-size: clamp(11px,1.55vw,16px) !important;
+  }
+}
+
+@media (max-width: 767px) {
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card {
+    grid-template-rows: auto 38px !important;
+    padding: 4px !important;
+    gap: 3px !important;
+    border-width: 3px !important;
+    border-radius: 18px !important;
+    box-shadow:
+      inset 0 2px rgba(255,255,255,.72),
+      0 5px 0 var(--card-accent, #2b9fe8),
+      0 8px 12px rgba(46,86,47,.28) !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card > .game-art.game-art {
+    border-radius: 12px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card > .game-art.game-art > img {
+    border-radius: 9px !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card > strong {
+    height: 38px !important;
+    min-height: 38px !important;
+    max-height: 38px !important;
+    padding: 2px 3px !important;
+    border-radius: 11px !important;
+    font-size: clamp(8px,2.45vw,11px) !important;
+    line-height: .98 !important;
+  }
+  html body.launcher-active .start-screen.launcher-screen
+    .game-card.game-card.game-card.game-card > .game-number {
+    top: 5px !important;
+    left: 5px !important;
+    width: 32px !important;
+    height: 32px !important;
+    min-width: 32px !important;
+    min-height: 32px !important;
+    border-width: 2px !important;
+    box-shadow:
+      0 0 0 2px color-mix(in srgb,var(--badge-color),#fff 56%),
+      inset 0 2px rgba(255,255,255,.68),
+      inset 0 -3px rgba(0,0,0,.2),
+      0 3px 0 color-mix(in srgb,var(--badge-color),#000 42%),
+      0 5px 8px rgba(35,70,86,.34) !important;
+    font-size: 15px !important;
+  }
+}
+
+

@@ -1,0 +1,127 @@
+/* Responsive interaction polish for eligible games. Game 08 is excluded. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) button,
+  body.word-mode .word-experience button,
+  .game-card:not([data-game-id="word-basket"])
+) {
+  transition:translate .18s ease,scale .18s ease,rotate .18s ease,filter .18s ease,box-shadow .18s ease!important;
+  -webkit-tap-highlight-color:transparent;
+}
+
+@media (hover:hover) and (pointer:fine) {
+  .pl-game-shell-polished:not([data-game-number="08"]) button:not(:disabled):hover,
+  body.word-mode .word-experience button:not(:disabled):hover {
+    translate:0 -3px;
+    scale:1.025;
+    filter:brightness(1.09) saturate(1.08);
+  }
+
+  .pl-game-shell-polished:not([data-game-number="08"]) :is(.pl-home,.pl-sound):not(:disabled):hover,
+  body.word-mode .word-experience :is(.word-home-control,[data-word-music-button]):not(:disabled):hover {
+    rotate:-4deg;
+    scale:1.07;
+    filter:brightness(1.12) saturate(1.1) drop-shadow(0 6px 7px rgba(18,70,105,.24));
+  }
+
+  .game-card:not([data-game-id="word-basket"]):hover {
+    translate:0 -7px;
+    scale:1.025;
+    filter:brightness(1.055) saturate(1.06);
+  }
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) button:not(:disabled):active,
+body.word-mode .word-experience button:not(:disabled):active,
+.game-card:not([data-game-id="word-basket"]):active {
+  translate:0 3px;
+  scale:.97;
+  filter:brightness(.97) saturate(1.08);
+  transition-duration:.07s!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) button,
+  body.word-mode .word-experience button,
+  .game-card:not([data-game-id="word-basket"])
+).is-ui-clicked {
+  animation:plUiClickFlash .24s ease-out!important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) :is(.pl-start,.pl-next,.pl-play-again,.pl-complete-home),
+body.word-mode .word-experience .word-main-play {
+  position:relative!important;
+  isolation:isolate;
+  overflow:hidden!important;
+  animation:plPrimaryBreathe 2.2s ease-in-out infinite;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-start > span,
+body.word-mode .word-experience .word-main-play > span {
+  display:inline-block;
+  animation:plPlayIconNudge 1.15s ease-in-out infinite;
+  transform-origin:center;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) :is(.pl-start,.pl-next,.pl-play-again,.pl-complete-home)::after,
+body.word-mode .word-experience .word-main-play::after {
+  content:"";
+  position:absolute;
+  z-index:0;
+  top:-35%;
+  bottom:-35%;
+  left:-42%;
+  width:28%;
+  transform:skewX(-22deg);
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.76),transparent);
+  pointer-events:none;
+  animation:plPrimaryShine 2.75s ease-in-out infinite;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) :is(.pl-start,.pl-next,.pl-play-again,.pl-complete-home) > *,
+body.word-mode .word-experience .word-main-play > * {
+  position:relative;
+  z-index:1;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) :is([data-answer],.pl-jigsaw-piece,.pl-puzzle-piece,.pl-shape-piece):focus-visible,
+body.word-mode .word-experience [data-word-choice]:focus-visible {
+  outline:4px solid rgba(255,235,80,.95)!important;
+  outline-offset:4px!important;
+  filter:brightness(1.1) saturate(1.1);
+}
+
+@keyframes plPrimaryBreathe {
+  0%,100% { scale:1; }
+  50% { scale:1.025; }
+}
+@keyframes plPlayIconNudge {
+  0%,100% { transform:translateX(0) scale(1); }
+  50% { transform:translateX(4px) scale(1.08); }
+}
+@keyframes plPrimaryShine {
+  0%,48% { left:-42%; opacity:0; }
+  58% { opacity:1; }
+  78%,100% { left:118%; opacity:0; }
+}
+@keyframes plUiClickFlash {
+  0% { filter:brightness(1); }
+  45% { filter:brightness(1.24) saturate(1.16); }
+  100% { filter:brightness(1); }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) button,
+    body.word-mode .word-experience button,
+    .game-card:not([data-game-id="word-basket"])
+  ) {
+    animation:none!important;
+    transition:none!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-start > span,
+  body.word-mode .word-experience .word-main-play > span,
+  .pl-game-shell-polished:not([data-game-number="08"]) :is(.pl-start,.pl-next,.pl-play-again,.pl-complete-home)::after,
+  body.word-mode .word-experience .word-main-play::after {
+    animation:none!important;
+  }
+}

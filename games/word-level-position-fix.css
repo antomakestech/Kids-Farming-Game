@@ -1,0 +1,15 @@
+/* Game 01 level-selection heading placement. Game 08 is intentionally unaffected. */
+body.word-mode .word-experience .word-level-view.is-active > .word-panel-title {
+  position:relative!important;
+  top:-10px!important;
+}
+
+@media(max-width:600px) {
+  body.word-mode .word-experience .word-level-view.is-active > .word-panel-title {
+    top:-12px!important;
+  }
+
+  html body.word-mode .word-experience:not(.word-home-active) .word-play-view .word-choice-row {
+    margin-top:30px!important;
+  }
+}

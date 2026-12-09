@@ -1,0 +1,718 @@
+/* Professional title treatment for eligible games only. Game 08 is excluded. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+  body.word-mode .word-experience .word-top-title
+) {
+  overflow: hidden !important;
+  isolation: isolate !important;
+  border: 3px solid rgba(255,255,255,.98) !important;
+  border-radius: 999px !important;
+  background:
+    linear-gradient(180deg,rgba(255,255,255,.9) 0 3%,rgba(255,255,255,.38) 4% 20%,transparent 42%),
+    linear-gradient(135deg,var(--theme-secondary,#41c8ff),var(--theme-primary,#078ed4) 52%,var(--theme-deep,#07549c)) !important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.96),
+    inset 0 -4px 0 rgba(0,35,91,.22),
+    0 4px 0 var(--theme-deep,#07549c),
+    0 9px 18px rgba(8,39,80,.24) !important;
+}
+
+/* Final cascade winner for the responsive storybook intro card. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+) {
+  overflow:hidden!important;
+  padding:clamp(10px,1.25vw,16px)!important;
+  gap:clamp(8px,1vw,12px)!important;
+  border:5px solid transparent!important;
+  border-radius:clamp(24px,2.2vw,34px)!important;
+  background:
+    radial-gradient(circle at 9% 12%,rgba(255,255,255,.95) 0 4px,transparent 5px),
+    radial-gradient(circle at 91% 84%,rgba(255,255,255,.72) 0 5px,transparent 6px),
+    linear-gradient(145deg,rgba(255,255,250,.98),rgba(236,255,248,.97)) padding-box,
+    linear-gradient(125deg,#ff78ad 0%,#ffd75d 26%,#62d987 51%,#55c9f4 75%,#a980ef 100%) border-box!important;
+  background-clip:padding-box,padding-box,padding-box,border-box!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.95),inset 0 -2px 0 rgba(72,144,112,.12),0 7px 0 color-mix(in srgb,var(--theme-deep,#288f56) 72%,#244b3a),0 15px 26px rgba(31,76,57,.24)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+  width:calc(100% - 8px)!important;
+  max-width:none!important;
+  margin:2px auto 1px!important;
+  padding:clamp(8px,1vw,12px) clamp(13px,2vw,22px)!important;
+  border:2px solid rgba(255,255,255,.98)!important;
+  border-radius:15px!important;
+  background:linear-gradient(180deg,#fff9d8 0%,#ffe99f 100%)!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.9),0 3px 0 #e1ae45,0 7px 12px rgba(104,74,31,.14)!important;
+  color:#5e365f!important;
+  font-weight:900!important;
+  line-height:1.28!important;
+  text-shadow:0 1px 0 #fff!important;
+}
+@media (max-width:600px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+    body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+  ) {
+    padding:9px!important;
+    gap:8px!important;
+    border-width:4px!important;
+    border-radius:23px!important;
+    box-shadow:inset 0 2px 0 rgba(255,255,255,.94),0 6px 0 color-mix(in srgb,var(--theme-deep,#288f56) 72%,#244b3a),0 12px 20px rgba(31,76,57,.22)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+    width:calc(100% - 4px)!important;
+    padding:8px 10px!important;
+    border-radius:13px!important;
+    font-size:clamp(14px,3.7vw,17px)!important;
+  }
+}
+
+/* Kids storybook intro card — eligible games only. Game 08 is excluded. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+) {
+  position:relative!important;
+  isolation:isolate!important;
+  overflow:hidden!important;
+  padding:clamp(10px,1.25vw,16px)!important;
+  gap:clamp(8px,1vw,12px)!important;
+  border:5px solid transparent!important;
+  border-radius:clamp(24px,2.2vw,34px)!important;
+  background:
+    radial-gradient(circle at 9% 12%,rgba(255,255,255,.95) 0 4px,transparent 5px),
+    radial-gradient(circle at 91% 84%,rgba(255,255,255,.72) 0 5px,transparent 6px),
+    linear-gradient(145deg,rgba(255,255,250,.98),rgba(236,255,248,.97)) padding-box,
+    linear-gradient(125deg,#ff78ad 0%,#ffd75d 26%,#62d987 51%,#55c9f4 75%,#a980ef 100%) border-box!important;
+  background-clip:padding-box,padding-box,padding-box,border-box!important;
+  box-shadow:
+    inset 0 2px 0 rgba(255,255,255,.95),
+    inset 0 -2px 0 rgba(72,144,112,.12),
+    0 7px 0 color-mix(in srgb,var(--theme-deep,#288f56) 72%,#244b3a),
+    0 15px 26px rgba(31,76,57,.24)!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+)::before {
+  content:none!important;
+  display:none!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > *,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > *
+) { position:relative; z-index:1; }
+
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card :is(.pl-scene-frame,.pl-phonics-preview),
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > .pl-unique-scene,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview {
+  overflow:hidden!important;
+  border:3px solid rgba(255,255,255,.96)!important;
+  border-radius:clamp(17px,1.8vw,25px)!important;
+  background:#fff!important;
+  box-shadow:0 3px 0 color-mix(in srgb,var(--theme-primary,#56bd75) 48%,#5f8a76),0 8px 16px rgba(43,80,68,.16)!important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+  width:calc(100% - 8px)!important;
+  max-width:none!important;
+  box-sizing:border-box!important;
+  margin:2px auto 1px!important;
+  padding:clamp(8px,1vw,12px) clamp(13px,2vw,22px)!important;
+  border:2px solid rgba(255,255,255,.98)!important;
+  border-radius:15px!important;
+  background:linear-gradient(180deg,#fff9d8 0%,#ffe99f 100%)!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.9),0 3px 0 #e1ae45,0 7px 12px rgba(104,74,31,.14)!important;
+  color:#5e365f!important;
+  font-weight:900!important;
+  line-height:1.28!important;
+  text-shadow:0 1px 0 #fff!important;
+}
+
+@media (max-width:600px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+    body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+  ) {
+    padding:9px!important;
+    gap:8px!important;
+    border-width:4px!important;
+    border-radius:23px!important;
+    box-shadow:inset 0 2px 0 rgba(255,255,255,.94),0 6px 0 color-mix(in srgb,var(--theme-deep,#288f56) 72%,#244b3a),0 12px 20px rgba(31,76,57,.22)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+    width:calc(100% - 4px)!important;
+    padding:8px 10px!important;
+    border-radius:13px!important;
+    font-size:clamp(14px,3.7vw,17px)!important;
+  }
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  max-width: 100% !important;
+  overflow: visible !important;
+  gap: 0 !important;
+  color: #fff !important;
+  font-family: "Arial Rounded MT Bold","Trebuchet MS",Arial,sans-serif !important;
+  font-size: clamp(30px,2.65vw,39px) !important;
+  font-weight: 1000 !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+  letter-spacing: .005em !important;
+  white-space: nowrap !important;
+  text-align: center !important;
+  transform: none !important;
+  filter: none !important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-title-letter,
+  body.word-mode .word-experience .word-top-title .pl-title-letter
+) {
+  position: relative !important;
+  display: inline-block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #fff !important;
+  background: linear-gradient(180deg,#fff 0 34%,#dff5ff 50%,#fff 78%,#c5e9ff 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -webkit-text-stroke: .55px rgba(255,255,255,.98) !important;
+  text-shadow: none !important;
+  filter:
+    drop-shadow(0 2px 0 color-mix(in srgb,var(--theme-deep,#07549c),#001c43 24%))
+    drop-shadow(0 3px 1px rgba(0,29,67,.42)) !important;
+  transform: none !important;
+  animation: none !important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-title-letter,
+  body.word-mode .word-experience .word-top-title .pl-title-letter
+)::before,
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-title-letter,
+  body.word-mode .word-experience .word-top-title .pl-title-letter
+)::after {
+  content: none !important;
+  display: none !important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-title-space,
+  body.word-mode .word-experience .word-top-title .pl-title-space
+) {
+  flex: 0 0 .32em !important;
+  width: .32em !important;
+  min-width: .32em !important;
+  font-size: inherit !important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-long-title {
+  font-size: clamp(23px,2.05vw,30px) !important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-very-long-title {
+  font-size: clamp(17px,1.55vw,23px) !important;
+}
+
+@media (max-width: 768px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+    body.word-mode .word-experience .word-top-title
+  ) {
+    min-height: 52px !important;
+    padding: 5px 9px 8px !important;
+  }
+
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size: clamp(20px,5.25vw,26px) !important;
+  }
+
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-long-title {
+    font-size: clamp(15px,4vw,20px) !important;
+  }
+
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-very-long-title {
+    font-size: clamp(11px,3vw,15px) !important;
+    letter-spacing: -.012em !important;
+  }
+}
+
+@media (max-width: 390px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size: clamp(18px,5vw,22px) !important;
+  }
+
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-long-title {
+    font-size: clamp(14px,3.75vw,17px) !important;
+  }
+
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title.is-very-long-title {
+    font-size: clamp(10px,2.75vw,13px) !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-title-letter,
+    body.word-mode .word-experience .word-top-title .pl-title-letter
+  ) {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Compact introduction cards: fit the artwork instead of filling the viewport.
+   Game 08 is deliberately excluded from every selector in this block. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card {
+  width: min(var(--intro-card-fit-width, 500px), 500px, calc(100vw - 40px)) !important;
+  max-width: 500px !important;
+  box-sizing: border-box !important;
+  padding: clamp(10px, 1.2vw, 16px) !important;
+  gap: clamp(7px, .8vw, 11px) !important;
+  margin-inline: auto !important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > .pl-unique-scene,
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > .pl-phonics-preview,
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card .pl-scene-frame {
+  width: 100% !important;
+  max-width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card img {
+  display: block !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  margin-inline: auto !important;
+  object-fit: contain !important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction {
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 4px 8px 2px !important;
+  box-sizing: border-box !important;
+  text-align: center !important;
+}
+
+@media (max-width: 600px) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card {
+    width: min(var(--intro-card-fit-width, 400px), 400px, calc(100vw - 32px)) !important;
+    max-width: 400px !important;
+    padding: 10px !important;
+    gap: 8px !important;
+  }
+}
+
+/* Game 01 uses separate intro markup. Keep its card only one small frame wider
+   than the fruit artwork, including on wider phones. */
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board {
+  width: min(500px, calc(100vw - 40px)) !important;
+  max-width: 500px !important;
+  box-sizing: border-box !important;
+  padding: clamp(10px, 1.2vw, 16px) !important;
+  gap: clamp(7px, .8vw, 11px) !important;
+  margin-inline: auto !important;
+}
+
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview img {
+  width: 100% !important;
+  max-width: 100% !important;
+  margin-inline: auto !important;
+  box-sizing: border-box !important;
+}
+
+@media (max-width: 600px) {
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board {
+    width: min(400px, calc(100vw - 32px)) !important;
+    max-width: 400px !important;
+    padding: 10px !important;
+    gap: 8px !important;
+  }
+}
+
+/* Final eligible-title colour contract: clean glossy white text on every
+   themed capsule. These selectors intentionally cannot match Game 08. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter {
+  color: #fff !important;
+  background: linear-gradient(180deg, #fff 0 28%, #eaf8ff 48%, #fff 72%, #ccecff 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+  -webkit-text-stroke: .7px rgba(255,255,255,.98) !important;
+  text-shadow: none !important;
+  filter:
+    drop-shadow(0 2px 0 color-mix(in srgb, var(--theme-deep, #07549c), #00162e 22%))
+    drop-shadow(0 4px 2px rgba(0,25,58,.48)) !important;
+}
+
+/* Every eligible answer label stays white, including the yellow third option
+   whose older palette rule used dark brown text. */
+:is(
+  body.word-mode .word-experience .word-choice,
+  .pl-game-shell-polished:not([data-game-number="08"]) button[data-answer]
+) {
+  color: #fff !important;
+  text-shadow: 0 2px 0 rgba(70,34,12,.52), 0 3px 5px rgba(28,25,32,.25) !important;
+}
+
+body.word-mode .word-experience .word-choice:nth-child(n),
+.pl-game-shell-polished:not([data-game-number="08"]) button[data-answer]:nth-child(n) {
+  color: #fff !important;
+  text-shadow: 0 2px 0 rgba(70,34,12,.52), 0 3px 5px rgba(28,25,32,.25) !important;
+}
+
+html body.word-mode .word-experience .word-play-view .word-choice-row > button.word-choice:nth-child(n),
+html .pl-game-shell-polished:not([data-game-number="08"]) .pl-board button[data-answer]:nth-child(n) {
+  color: #fff !important;
+  text-shadow: 0 2px 0 rgba(70,34,12,.52), 0 3px 5px rgba(28,25,32,.25) !important;
+}
+
+@media (max-width: 600px) {
+  body.word-mode .word-experience:not(.word-home-active) .word-play-view {
+    width: 100% !important;
+    box-sizing: border-box !important;
+    padding-inline: 12px !important;
+  }
+
+  body.word-mode .word-experience:not(.word-home-active) .word-question-card,
+  html body.word-mode .word-experience:not(.word-home-active) .word-play-view .word-choice-row {
+    width: 100% !important;
+    max-width: 460px !important;
+    box-sizing: border-box !important;
+    margin-inline: auto !important;
+  }
+
+  body.word-mode .word-experience:not(.word-home-active) .word-choice-row {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 10px 12px !important;
+  }
+
+  body.word-mode .word-experience:not(.word-home-active) .word-question-card {
+    display: grid !important;
+    place-items: center !important;
+    overflow: hidden !important;
+  }
+
+  body.word-mode .word-experience:not(.word-home-active) .word-question-card > img {
+    position: absolute !important;
+    left: 50% !important;
+    top: 50% !important;
+    width: min(66%, 240px) !important;
+    height: min(72%, 190px) !important;
+    max-width: 66% !important;
+    max-height: 72% !important;
+    object-fit: contain !important;
+    object-position: center !important;
+    margin: 0 !important;
+    transform: translate(-50%, -50%) !important;
+  }
+}
+
+/* Final responsive storybook card overrides — keep this block last. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+) {
+  overflow:hidden!important;
+  padding:clamp(10px,1.25vw,16px)!important;
+  gap:clamp(8px,1vw,12px)!important;
+  border:4px solid rgba(255,255,255,.98)!important;
+  border-radius:clamp(24px,2.2vw,34px)!important;
+  background:linear-gradient(145deg,rgba(255,255,252,.99),rgba(239,255,246,.98))!important;
+  background-clip:padding-box!important;
+  box-shadow:
+    0 0 0 3px var(--theme-primary,#35b765),
+    inset 0 2px 0 rgba(255,255,255,.96),
+    0 7px 0 var(--theme-deep,#217b45),
+    0 15px 25px rgba(31,76,57,.22)!important;
+}
+
+/* Restore the original compact intro-card appearance. Game 08 stays excluded. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+) {
+  width:min(500px,calc(100vw - 40px))!important;
+  min-width:0!important;
+  max-width:500px!important;
+  overflow:hidden!important;
+  padding:clamp(10px,1.2vw,16px)!important;
+  gap:clamp(7px,.8vw,11px)!important;
+  border:4px solid rgba(255,255,255,.98)!important;
+  border-radius:clamp(24px,2vw,30px)!important;
+  background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(239,255,239,.96))!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 7px 0 var(--theme-deep,#217b45),0 13px 22px rgba(31,76,57,.2)!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+)::before { content:none!important; display:none!important; }
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card :is(.pl-scene-frame,.pl-phonics-preview),
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > .pl-unique-scene,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview {
+  width:100%!important;
+  max-width:100%!important;
+  overflow:hidden!important;
+  border:0!important;
+  border-radius:clamp(18px,1.8vw,24px)!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card img,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview img {
+  display:block!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  object-fit:contain!important;
+  margin:0 auto!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+  width:100%!important;
+  max-width:none!important;
+  margin:0 auto!important;
+  padding:5px 9px 3px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:#284c24!important;
+  font-weight:900!important;
+  line-height:1.28!important;
+  text-shadow:none!important;
+}
+@media(max-width:600px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+    body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+  ) {
+    width:calc(100vw - 36px)!important;
+    max-width:500px!important;
+    padding:9px!important;
+    gap:7px!important;
+    border-width:4px!important;
+    border-radius:24px!important;
+    box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 6px 0 var(--theme-deep,#217b45),0 11px 18px rgba(31,76,57,.19)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+    padding:5px 8px 2px!important;
+    font-size:clamp(14px,3.7vw,17px)!important;
+  }
+}
+
+/* Absolute final spacing winner for the separate Start Game control. */
+html body .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] :is(.pl-unique-intro,.pl-phonics-train-intro) > button.pl-start,
+html body.word-mode .word-experience.word-home-active .word-home-view.is-active > button.word-main-play {
+  margin:36px auto 0!important;
+  margin-block-start:36px!important;
+}
+@media(max-width:600px) {
+  html body .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] :is(.pl-unique-intro,.pl-phonics-train-intro) > button.pl-start,
+  html body.word-mode .word-experience.word-home-active .word-home-view.is-active > button.word-main-play {
+    margin-top:34px!important;
+    margin-block-start:34px!important;
+  }
+}
+
+/* Final intro Start-button placement: compact, centred and directly below
+   the media card on every eligible game. Game 08 is intentionally excluded. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] :is(.pl-unique-intro,.pl-phonics-train-intro),
+body.word-mode .word-experience.word-home-active .word-home-view.is-active {
+  align-items:center!important;
+  justify-items:center!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] :is(.pl-unique-intro,.pl-phonics-train-intro) > .pl-start,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-main-play {
+  position:relative!important;
+  inset:auto!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  align-self:center!important;
+  justify-self:center!important;
+  width:min(310px,calc(100vw - 48px))!important;
+  min-width:0!important;
+  max-width:310px!important;
+  min-height:58px!important;
+  margin:36px auto 0!important;
+  padding:10px 24px!important;
+  box-sizing:border-box!important;
+  transform:none!important;
+}
+@media(max-width:600px) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] :is(.pl-unique-intro,.pl-phonics-train-intro) > .pl-start,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-main-play {
+    width:min(310px,calc(100vw - 56px))!important;
+    min-height:58px!important;
+    margin-top:34px!important;
+  }
+}
+
+/* Game 01 mobile answer grid: even spacing, equal columns and safe screen edges. */
+@media(max-width:600px) {
+  html body.word-mode .word-experience:not(.word-home-active) .word-play-view .word-choice-row {
+    width:min(460px,calc(100vw - 24px))!important;
+    max-width:460px!important;
+    box-sizing:border-box!important;
+    display:grid!important;
+    grid-template-columns:repeat(2,minmax(0,1fr))!important;
+    grid-auto-rows:minmax(58px,auto)!important;
+    column-gap:12px!important;
+    row-gap:10px!important;
+    margin:10px auto 0!important;
+    padding:0!important;
+    align-items:stretch!important;
+    justify-items:stretch!important;
+    overflow:visible!important;
+  }
+  html body.word-mode .word-experience:not(.word-home-active) .word-play-view .word-choice-row > button.word-choice {
+    width:100%!important;
+    min-width:0!important;
+    min-height:58px!important;
+    height:100%!important;
+    margin:0!important;
+    padding:8px 10px!important;
+    box-sizing:border-box!important;
+    display:flex!important;
+    align-items:center!important;
+    justify-content:center!important;
+    text-align:center!important;
+  }
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+)::before {
+  content:none!important;
+  display:none!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+  width:calc(100% - 8px)!important;
+  max-width:none!important;
+  margin:2px auto 1px!important;
+  padding:clamp(8px,1vw,12px) clamp(13px,2vw,22px)!important;
+  border:2px solid rgba(255,255,255,.98)!important;
+  border-radius:15px!important;
+  background:linear-gradient(180deg,#fff9d8 0%,#ffe99f 100%)!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.9),0 3px 0 #e1ae45,0 7px 12px rgba(104,74,31,.14)!important;
+  color:#5e365f!important;
+  font-weight:900!important;
+  line-height:1.28!important;
+  text-shadow:0 1px 0 #fff!important;
+}
+@media (max-width:600px) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card {
+    width:min(var(--intro-card-fit-width,390px),390px,calc(100vw - 36px))!important;
+    max-width:390px!important;
+  }
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board {
+    width:min(390px,calc(100vw - 36px))!important;
+    max-width:390px!important;
+  }
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+    body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+  ) {
+    padding:8px!important;
+    gap:7px!important;
+    border-width:3px!important;
+    border-radius:23px!important;
+    box-shadow:0 0 0 3px var(--theme-primary,#35b765),inset 0 2px 0 rgba(255,255,255,.94),0 6px 0 var(--theme-deep,#217b45),0 12px 20px rgba(31,76,57,.2)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+    width:100%!important;
+    margin:0 auto 1px!important;
+    padding:8px 12px!important;
+    border-radius:13px!important;
+    font-size:clamp(13px,3.55vw,16px)!important;
+  }
+}
+
+/* Original intro-card reset — final cascade winner. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+) {
+  width:min(500px,calc(100vw - 40px))!important;
+  max-width:500px!important;
+  padding:clamp(10px,1.2vw,16px)!important;
+  gap:clamp(7px,.8vw,11px)!important;
+  border:4px solid rgba(255,255,255,.98)!important;
+  border-radius:clamp(24px,2vw,30px)!important;
+  background:linear-gradient(180deg,rgba(255,255,255,.98),rgba(239,255,239,.96))!important;
+  box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 7px 0 var(--theme-deep,#217b45),0 13px 22px rgba(31,76,57,.2)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card :is(.pl-scene-frame,.pl-phonics-preview),
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card > .pl-unique-scene,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active .word-orchard-preview {
+  width:100%!important;
+  max-width:100%!important;
+  border:0!important;
+  border-radius:clamp(18px,1.8vw,24px)!important;
+  background:transparent!important;
+  box-shadow:none!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+  width:100%!important;
+  margin:0 auto!important;
+  padding:5px 9px 3px!important;
+  border:0!important;
+  border-radius:0!important;
+  background:transparent!important;
+  box-shadow:none!important;
+  color:#284c24!important;
+  text-shadow:none!important;
+}
+@media(max-width:600px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-media-card,
+    body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board
+  ) {
+    width:calc(100vw - 36px)!important;
+    max-width:500px!important;
+    padding:9px!important;
+    gap:7px!important;
+    border-width:4px!important;
+    border-radius:24px!important;
+    box-shadow:inset 0 2px 0 rgba(255,255,255,.95),0 6px 0 var(--theme-deep,#217b45),0 11px 18px rgba(31,76,57,.19)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="intro"] .pl-intro-instruction,
+  body.word-mode .word-experience.word-home-active .word-home-view.is-active > .word-title-board.word-orchard-board > p {
+    padding:5px 8px 2px!important;
+    font-size:clamp(14px,3.7vw,17px)!important;
+  }
+}

@@ -1,0 +1,78 @@
+(() => {
+  const configs = window.GAME_CONFIGS || {};
+  const params = new URLSearchParams(window.location.search);
+  const aliases = {
+    fruit: "fruits",
+    fruits: "fruits",
+    veg: "vegetables",
+    veggie: "vegetables",
+    veggies: "vegetables",
+    vegetable: "vegetables",
+    vegetables: "vegetables",
+    insect: "insects",
+    insects: "insects",
+    domestic: "domestic",
+    "domestic-animals": "domestic",
+    wild: "wild",
+    "wild-animals": "wild",
+    water: "water",
+    "water-animals": "water",
+    mixed: "mixed",
+    "mixed-animal": "mixed",
+    "mixed-animals": "mixed",
+    "find-domestic": "find-domestic",
+    "find-domestic-animal": "find-domestic",
+    "find-domestic-animals": "find-domestic",
+    domesticfind: "find-domestic",
+    homes: "homes",
+    "animal-homes": "homes",
+    young: "animal-young-ones",
+    "young-ones": "animal-young-ones",
+    "animal-young": "animal-young-ones",
+    "animal-young-ones": "animal-young-ones",
+    color: "colours",
+    colors: "colours",
+    colour: "colours",
+    colours: "colours",
+    festival: "festivals",
+    festivals: "festivals",
+    food: "food",
+    national: "national-symbols",
+    symbols: "national-symbols",
+    "national-symbols": "national-symbols",
+    body: "body-parts",
+    "body-parts": "body-parts",
+    "parts-of-body": "body-parts",
+    preposition: "prepositions",
+    prepositions: "prepositions",
+    season: "seasons",
+    seasons: "seasons",
+    "sports-indoor": "sports-indoor",
+    indoor: "sports-indoor",
+    "indoor-sports": "sports-indoor",
+    "sports-outdoor": "sports-outdoor",
+    outdoor: "sports-outdoor",
+    "outdoor-sports": "sports-outdoor",
+    things: "things",
+    transport: "transport",
+    transports: "transport",
+    dress: "dresses",
+    dresses: "dresses",
+    "type-of-dresses": "dresses",
+    "types-of-dresses": "dresses",
+    "home-types": "home-types",
+    "types-of-homes": "home-types",
+    "type-of-homes": "home-types",
+    nature: "nature-types",
+    "nature-types": "nature-types",
+    "types-of-natures": "nature-types",
+    "type-of-natures": "nature-types"
+  };
+  const requestedGame = (params.get("game") || "fruits").trim().toLowerCase();
+  const normalizedGame = aliases[requestedGame] || requestedGame;
+  const gameKey = configs[normalizedGame] ? normalizedGame : "fruits";
+
+  window.GAME_KEY = gameKey;
+  window.GAME_CONFIG = configs[gameKey] || window.GAME_CONFIG || {};
+  document.documentElement.dataset.game = gameKey;
+})();

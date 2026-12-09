@@ -1,0 +1,158 @@
+(() => {
+  "use strict";
+
+  /* Only dedicated, supplied game environments belong here.  An omitted game
+     intentionally receives the neutral themed fallback instead of borrowing
+     another game's launcher art.  Game 08 is deliberately absent. */
+  window.PLAY_LEARN_BACKGROUND_CONFIG = Object.freeze({
+    "01": Object.freeze({
+      desktop: "assets/game-bg-01-ai-v3.webp",
+      mobile: "assets/game-bg-01-mobile-ai-v3.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center center",
+      mobileFit: "cover"
+    }),
+    "02": Object.freeze({ desktop: "assets/game-bg-02-ai-v3.webp", mobile: "assets/game-bg-02-mobile-ai-v3.webp", desktopPosition: "center center", mobilePosition: "center center", mobileFit: "cover" }),
+    "03": Object.freeze({ desktop: "assets/game-bg-03-ai-v3.webp", mobile: "assets/game-bg-03-mobile-ai-v3.webp", desktopPosition: "center center", mobilePosition: "center center", mobileFit: "cover" }),
+    "04": Object.freeze({ desktop: "assets/game-bg-04-ai-v3.webp", mobile: "assets/game-bg-04-mobile-ai-v3.webp", desktopPosition: "center center", mobilePosition: "center center", mobileFit: "cover" }),
+    "05": Object.freeze({ desktop: "assets/game-bg-05-ai-v3.webp", mobile: "assets/game-bg-05-mobile-ai-v3.webp", desktopPosition: "center center", mobilePosition: "center center", mobileFit: "cover" }),
+    "06": Object.freeze({ desktop: "assets/game-bg-06-ai-v3.webp", mobile: "assets/game-bg-06-mobile-ai-v3.webp", desktopPosition: "center center", mobilePosition: "center center", mobileFit: "cover" }),
+    "07": Object.freeze({
+      desktop: "assets/game-bg-07-ai.webp",
+      mobile: "assets/game-bg-07-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "09": Object.freeze({
+      desktop: "assets/game-bg-09-ai.webp",
+      mobile: "assets/game-bg-09-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "10": Object.freeze({ desktop: "assets/game-bg-10.webp", mobile: "assets/game-bg-10-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "11": Object.freeze({
+      desktop: "assets/game-bg-11-ai.webp",
+      mobile: "assets/game-bg-11-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "12": Object.freeze({
+      desktop: "assets/game-bg-12-ai.webp",
+      mobile: "assets/game-bg-12-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "13": Object.freeze({
+      desktop: "assets/game-bg-13-ai.webp",
+      mobile: "assets/game-bg-13-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "14": Object.freeze({
+      desktop: "assets/game-bg-14-ai.webp",
+      mobile: "assets/game-bg-14-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "15": Object.freeze({
+      desktop: "assets/game-bg-15-ai.webp",
+      mobile: "assets/game-bg-15-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "16": Object.freeze({
+      desktop: "assets/game-bg-16-ai.webp",
+      mobile: "assets/game-bg-16-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "17": Object.freeze({
+      desktop: "assets/game-bg-17-ai.webp",
+      mobile: "assets/game-bg-17-mobile-ai.webp",
+      desktopPosition: "center center",
+      mobilePosition: "center top",
+      mobileFit: "cover"
+    }),
+    "18": Object.freeze({ desktop: "assets/game-bg-18-ai.webp", mobile: "assets/game-bg-18-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "19": Object.freeze({ desktop: "assets/game-bg-19-ai.webp", mobile: "assets/game-bg-19-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "20": Object.freeze({ desktop: "assets/game-bg-20-ai.webp", mobile: "assets/game-bg-20-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "21": Object.freeze({ desktop: "assets/game-bg-21-ai.webp", mobile: "assets/game-bg-21-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "22": Object.freeze({ desktop: "assets/game-bg-22-ai.webp", mobile: "assets/game-bg-22-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "23": Object.freeze({ desktop: "assets/game-bg-23-ai.webp", mobile: "assets/game-bg-23-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "24": Object.freeze({ desktop: "assets/game-bg-24-ai.webp", mobile: "assets/game-bg-24-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "25": Object.freeze({ desktop: "assets/game-bg-25-ai.webp", mobile: "assets/game-bg-25-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "26": Object.freeze({ desktop: "assets/game-bg-26-ai.webp", mobile: "assets/game-bg-26-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "27": Object.freeze({ desktop: "assets/game-bg-27-ai.webp", mobile: "assets/game-bg-27-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "28": Object.freeze({ desktop: "assets/game-bg-28-ai.webp", mobile: "assets/game-bg-28-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "29": Object.freeze({ desktop: "assets/game-bg-29-ai.webp", mobile: "assets/game-bg-29-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "30": Object.freeze({ desktop: "assets/game-bg-30-ai.webp", mobile: "assets/game-bg-30-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "31": Object.freeze({ desktop: "assets/game-bg-31-ai.webp", mobile: "assets/game-bg-31-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "32": Object.freeze({ desktop: "assets/game-bg-32-ai.webp", mobile: "assets/game-bg-32-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "33": Object.freeze({ desktop: "assets/game-bg-33-ai.webp", mobile: "assets/game-bg-33-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "34": Object.freeze({ desktop: "assets/game-bg-34-ai.webp", mobile: "assets/game-bg-34-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "35": Object.freeze({ desktop: "assets/game-bg-35-ai.webp", mobile: "assets/game-bg-35-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "36": Object.freeze({ desktop: "assets/game-bg-36-ai.webp", mobile: "assets/game-bg-36-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "37": Object.freeze({ desktop: "assets/game-bg-37-ai.webp", mobile: "assets/game-bg-37-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "38": Object.freeze({ desktop: "assets/game-bg-38-ai.webp", mobile: "assets/game-bg-38-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "39": Object.freeze({ desktop: "assets/game-bg-39-ai.webp", mobile: "assets/game-bg-39-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "40": Object.freeze({ desktop: "assets/game-bg-40-ai.webp", mobile: "assets/game-bg-40-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "41": Object.freeze({ desktop: "assets/game-bg-41-ai.webp", mobile: "assets/game-bg-41-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "42": Object.freeze({ desktop: "assets/game-bg-42-ai.webp", mobile: "assets/game-bg-42-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "43": Object.freeze({ desktop: "assets/game-bg-43-ai.webp", mobile: "assets/game-bg-43-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "44": Object.freeze({ desktop: "assets/game-bg-44-ai.webp", mobile: "assets/game-bg-44-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "45": Object.freeze({ desktop: "assets/game-bg-45-ai.webp", mobile: "assets/game-bg-45-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "46": Object.freeze({ desktop: "assets/game-bg-46-ai.webp", mobile: "assets/game-bg-46-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "47": Object.freeze({ desktop: "assets/game-bg-47-ai.webp", mobile: "assets/game-bg-47-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "48": Object.freeze({ desktop: "assets/game-bg-48-ai.webp", mobile: "assets/game-bg-48-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "49": Object.freeze({ desktop: "assets/game-bg-49-ai.webp", mobile: "assets/game-bg-49-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "50": Object.freeze({ desktop: "assets/game-bg-50-ai.webp", mobile: "assets/game-bg-50-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "51": Object.freeze({ desktop: "assets/game-bg-51-ai.webp", mobile: "assets/game-bg-51-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "52": Object.freeze({ desktop: "assets/game-bg-52-ai.webp", mobile: "assets/game-bg-52-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "53": Object.freeze({ desktop: "assets/game-bg-53-ai.webp", mobile: "assets/game-bg-53-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "54": Object.freeze({ desktop: "assets/game-bg-54-ai.webp", mobile: "assets/game-bg-54-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "55": Object.freeze({ desktop: "assets/game-bg-55-ai.webp", mobile: "assets/game-bg-55-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "56": Object.freeze({ desktop: "assets/game-bg-56-ai.webp", mobile: "assets/game-bg-56-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "57": Object.freeze({ desktop: "assets/game-bg-57-ai.webp", mobile: "assets/game-bg-57-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "58": Object.freeze({ desktop: "assets/game-bg-58-ai.webp", mobile: "assets/game-bg-58-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "59": Object.freeze({ desktop: "assets/game-bg-59-ai.webp", mobile: "assets/game-bg-59-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "60": Object.freeze({ desktop: "assets/game-bg-60-ai.webp", mobile: "assets/game-bg-60-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "61": Object.freeze({ desktop: "assets/game-bg-61-ai.webp", mobile: "assets/game-bg-61-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "62": Object.freeze({ desktop: "assets/game-bg-62-ai.webp", mobile: "assets/game-bg-62-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "63": Object.freeze({ desktop: "assets/game-bg-63-ai.webp", mobile: "assets/game-bg-63-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "64": Object.freeze({ desktop: "assets/game-bg-64-ai.webp", mobile: "assets/game-bg-64-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "65": Object.freeze({ desktop: "assets/game-bg-65-ai.webp", mobile: "assets/game-bg-65-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "66": Object.freeze({ desktop: "assets/game-bg-66-ai.webp", mobile: "assets/game-bg-66-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "67": Object.freeze({ desktop: "assets/game-bg-67-ai.webp", mobile: "assets/game-bg-67-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "68": Object.freeze({ desktop: "assets/game-bg-68-ai.webp", mobile: "assets/game-bg-68-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "69": Object.freeze({ desktop: "assets/game-bg-69-ai.webp", mobile: "assets/game-bg-69-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "70": Object.freeze({ desktop: "assets/game-bg-70-ai.webp", mobile: "assets/game-bg-70-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "71": Object.freeze({ desktop: "assets/game-bg-71-ai.webp", mobile: "assets/game-bg-71-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "72": Object.freeze({ desktop: "assets/game-bg-72-ai.webp", mobile: "assets/game-bg-72-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "73": Object.freeze({ desktop: "assets/game-bg-73-ai.webp", mobile: "assets/game-bg-73-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "74": Object.freeze({ desktop: "assets/game-bg-74-ai.webp", mobile: "assets/game-bg-74-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "75": Object.freeze({ desktop: "assets/game-bg-75-ai.webp", mobile: "assets/game-bg-75-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "76": Object.freeze({ desktop: "assets/game-bg-76-ai.webp", mobile: "assets/game-bg-76-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "77": Object.freeze({ desktop: "assets/game-bg-77-ai.webp", mobile: "assets/game-bg-77-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "78": Object.freeze({ desktop: "assets/game-bg-78-ai.webp", mobile: "assets/game-bg-78-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "79": Object.freeze({ desktop: "assets/game-bg-79-ai.webp", mobile: "assets/game-bg-79-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "80": Object.freeze({ desktop: "assets/game-bg-80-ai.webp", mobile: "assets/game-bg-80-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "81": Object.freeze({ desktop: "assets/game-bg-81-ai.webp", mobile: "assets/game-bg-81-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "82": Object.freeze({ desktop: "assets/game-bg-82-ai.webp", mobile: "assets/game-bg-82-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "83": Object.freeze({ desktop: "assets/game-bg-83-ai.webp", mobile: "assets/game-bg-83-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "84": Object.freeze({ desktop: "assets/game-bg-84-ai.webp", mobile: "assets/game-bg-84-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "85": Object.freeze({ desktop: "assets/game-bg-85-ai.webp", mobile: "assets/game-bg-85-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "86": Object.freeze({ desktop: "assets/game-bg-86-ai.webp", mobile: "assets/game-bg-86-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "87": Object.freeze({ desktop: "assets/game-bg-87-ai.webp", mobile: "assets/game-bg-87-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "88": Object.freeze({ desktop: "assets/game-bg-88-ai.webp", mobile: "assets/game-bg-88-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "89": Object.freeze({ desktop: "assets/game-bg-89-ai.webp", mobile: "assets/game-bg-89-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" }),
+    "90": Object.freeze({ desktop: "assets/game-bg-90-ai.webp", mobile: "assets/game-bg-90-mobile-ai.webp", desktopPosition: "center center", mobilePosition: "center top", mobileFit: "cover" })
+  });
+})();

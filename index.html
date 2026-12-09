@@ -1,0 +1,706 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play & Learn</title>
+  <meta name="theme-color" content="#078ed4" />
+  <meta name="application-name" content="Play & Learn" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest?v=offline-pwa-20261204-v1" />
+  <link rel="icon" href="assets/pwa-icon-192.png" sizes="192x192" type="image/png" />
+  <link rel="apple-touch-icon" href="assets/pwa-icon-192.png" />
+  <link rel="stylesheet" href="style.css?v=eligible-heavy-assets-20261204-v3" />
+  <link rel="stylesheet" href="drag-fix.css?v=game01-active-feedback-20261130-v2" />
+  <link rel="stylesheet" href="launcher-final.css?v=game01-mobile-grid-20261204-v10" />
+<link rel="stylesheet" href="games/play-learn-games.css?v=games31-45-logic-review-20261204-v28" />
+  <link rel="stylesheet" href="games/glossy-ui-eligible.css?v=runtime-images-optimized-20261201-v2" />
+  <link rel="stylesheet" href="games/toy-title-final.css?v=long-title-fit-20261130-v8" />
+  <link rel="stylesheet" href="games/game-panel-backgrounds.css?v=stable-feedback-slot-20261127-v3" />
+  <link rel="stylesheet" href="games/game-theme-controls.css?v=mobile-floating-level-dock-20261204-v19" />
+  <link rel="stylesheet" href="games/game-interactions.css?v=eligible-interactions-20261127-v1" />
+  <link rel="stylesheet" href="games/professional-title-eligible.css?v=lower-intro-start-button-20261207-v20" />
+  <link rel="stylesheet" href="games/start-button-placement-fix.css?v=20261207-v2" />
+  <link rel="stylesheet" href="games/word-level-position-fix.css?v=20261207-v4" />
+  <link rel="stylesheet" href="games/pause-ui-professional.css?v=20261207-v2" />
+  <link rel="stylesheet" href="games/home-control-single-layer.css?v=20261207-v4" />
+</head>
+<body>
+<input class="launcher-settings-open-toggle" id="launcherSettingsOpen" type="checkbox" aria-hidden="true">
+<section class="start-screen launcher-screen" id="startScreen" aria-label="Choose a game">
+    <div class="start-sky launcher-sky" aria-hidden="true">
+      <span class="start-cloud start-cloud-a"></span>
+      <span class="start-cloud start-cloud-b"></span>
+      <span class="start-cloud start-cloud-c"></span>
+    </div>
+    <div class="start-island launcher-island" aria-hidden="true">
+      <span class="start-tree tree-left"></span>
+      <span class="start-tree tree-right"></span>
+      <span class="start-bush start-bush-left"></span>
+      <span class="start-bush start-bush-right"></span>
+    </div>
+    <div class="start-fruits launcher-floating-fruits" aria-hidden="true">
+      <img src="assets/fruits-transparent/apple.svg" alt="" />
+      <img src="assets/fruits-transparent/grapes.svg" alt="" />
+      <img src="assets/fruits-transparent/orange.svg" alt="" />
+    </div>
+    <img class="launcher-rabbit" src="assets/animals/domestic/rabbit.svg" alt="" aria-hidden="true" />
+    <img class="launcher-monkey" src="assets/animals/wild/monkey.svg" alt="" aria-hidden="true" />
+    <img class="launcher-bird" src="assets/category-packs/things/bird.svg" alt="" aria-hidden="true" />
+    <img class="start-helper" src="assets/farm-helper.png" alt="" aria-hidden="true" />
+    <div class="launcher-topbar">
+      <button class="launcher-home" type="button" data-launcher-action="home" aria-label="Home">⌂</button>
+      <div class="launcher-title-stack">
+        <div class="launcher-brand-board">
+          <h1 id="startTitle" aria-label="Play and Learn">
+            <span class="logo-play">Play</span>
+            <span class="logo-amp">&amp;</span>
+            <span class="logo-learn">Learn</span>
+          </h1>
+        </div>
+        <p class="start-badge launcher-badge">Choose a Game</p>
+      </div>
+      <label class="launcher-settings" for="launcherSettingsOpen" role="button" tabindex="0" aria-label="Settings">⚙</label>
+    </div>
+    <div class="start-panel launcher-panel">
+      <p class="launcher-hint" id="launcherHint">Tap any game to play and learn!</p>
+      <div class="mode-grid game-grid" id="gameGrid">
+        <button class="game-card game-card-feature" type="button" data-category="language" data-launch="match-word">
+          <span class="game-number">01</span>
+          <span class="game-art match-word-art" aria-hidden="true">
+            <img class="launcher-card-image" src="assets/launcher-card-01-apple.webp" alt="" loading="eager" fetchpriority="high" decoding="async" />
+          </span>
+          <strong>Match the Word</strong>
+          <span>Match the word with the correct picture.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="picture-puzzle">
+          <span class="game-number">02</span>
+          <span class="game-art puzzle-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-02-puzzle.webp" alt="" loading="eager" fetchpriority="high" decoding="async" /></span>
+          <strong>Picture Puzzle Match</strong>
+          <span>Choose the missing piece and complete the picture.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="first-letter">
+          <span class="game-number">03</span>
+          <span class="game-art letter-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-03-abc.webp" alt="" loading="eager" fetchpriority="high" decoding="async" /></span>
+          <strong>First Letter Match</strong>
+          <span>Match the first letter.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds" data-game-id="image-sound">
+          <span class="game-number">04</span>
+          <span class="game-art sound-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-04-elephant.webp" alt="" loading="eager" fetchpriority="high" decoding="async" /></span>
+          <strong>Image &amp; Sound Match</strong>
+          <span>Look, listen and choose the matching name.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds" data-game-id="animal-sound">
+          <span class="game-number">05</span>
+          <span class="game-art animal-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-05-cow.webp" alt="" loading="eager" fetchpriority="high" decoding="async" /></span>
+          <strong>Animal Sound Match</strong>
+          <span>Listen to the animal sound and match it.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="catch-letter">
+          <span class="game-number">06</span>
+          <span class="game-art cloud-letter-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-06-letter.webp" alt="" loading="lazy" decoding="async" /></span>
+          <strong>Catch the Letter</strong>
+          <span>Catch the correct letter.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="pop-letter">
+          <span class="game-number">07</span>
+          <span class="game-art balloon-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-07-balloons.webp" alt="" loading="lazy" decoding="async" /></span>
+          <strong>Pop the Correct Letter</strong>
+          <span>Find and pop the correct letter.</span>
+        </button>
+        <button class="game-card mode-card" type="button" data-mode="evaluation" data-category="language">
+          <span class="game-number">08</span>
+          <span class="game-art word-basket-art" aria-hidden="true">
+            <img class="launcher-card-image" src="assets/launcher-card-08-basket.png" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Word Basket</strong>
+          <span>Place words in the basket.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="number-games">
+          <span class="game-number">09</span>
+          <span class="game-art number-art" aria-hidden="true"><img class="launcher-card-image" src="assets/launcher-card-09-numbers.webp" alt="" loading="lazy" decoding="async" /></span>
+          <strong>Number Games</strong>
+          <span>Play with counting and numbers.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="memory-match">
+          <span class="game-number">10</span>
+          <span class="game-art new-art-scene memory-scene memory-scene-reference" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-10-memory-match.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Memory Match</strong>
+          <span>Flip cards and find matching pairs.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="sort-match">
+          <span class="game-number">11</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-11-sort-match.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Sort &amp; Match</strong>
+          <span>Drag pictures into the right group.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language life" data-game-id="odd-one">
+          <span class="game-number">12</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-12-odd-one.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Which One Is Different?</strong>
+          <span>Find the picture that does not belong.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="trace-letter">
+          <span class="game-number">13</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-13-trace-letter.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Rainbow Letter Trace</strong>
+          <span>Trace letters with a rainbow trail.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="butterfly-hunt">
+          <span class="game-number">14</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-14-butterfly-hunt.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Butterfly Letter Hunt</strong>
+          <span>Catch the butterfly with the letter.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds language" data-game-id="beginning-sound">
+          <span class="game-number">15</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-15-beginning-sound.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Beginning Sound Match</strong>
+          <span>Find the first sound in each word.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds language" data-game-id="ending-sound">
+          <span class="game-number">16</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-16-ending-sound.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Ending Letter Match</strong>
+          <span>Find the last letter in each word.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="phonics-train">
+          <span class="game-number">17</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-16-phonics-train.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Phonics Train</strong>
+          <span>Choose the right sound wagon.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="pop-number">
+          <span class="game-number">18</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-18-pop-number-v2.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Pop Number Balloons</strong>
+          <span>Pop the balloon with the target number.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="shape-match">
+          <span class="game-number">19</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/intro-shape-match-optimized.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Shape Match</strong><span>Drag shapes to their outlines.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths life" data-game-id="color-sort">
+          <span class="game-number">20</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-20-color-sort.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Color Sorting</strong><span>Sort objects into colors.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="memory-grid">
+          <span class="game-number">21</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-21-memory-grid.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Memory Grid Challenge</strong><span>Clear grids that grow from three to five pairs.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds" data-game-id="animal-audio">
+          <span class="game-number">22</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-22-animal-sounds.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Animal Sound Quiz</strong><span>Listen and choose the matching animal name.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="count-match">
+          <span class="game-number">23</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true">
+            <img class="reference-card-image" src="assets/launcher-card-23-count-match.webp" alt="" loading="lazy" decoding="async" />
+          </span>
+          <strong>Count &amp; Match</strong><span>Count objects and numbers.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="jigsaw-puzzle">
+          <span class="game-number">24</span>
+          <span class="game-art new-art-scene future-art jigsaw-card" aria-hidden="true"><img src="assets/launcher-card-24-puzzle.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Puzzle Game</strong><span>Complete the animal picture.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life language" data-game-id="find-difference">
+          <span class="game-number">25</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-25-difference.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Find the Difference</strong><span>Spot what changed.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="shadow-match">
+          <span class="game-number">26</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-26-shadow.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Shadow Matching</strong><span>Match the animal shadow.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="maze-adventure">
+          <span class="game-number">27</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-27-maze.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Maze Adventure</strong><span>Reach the treasure.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language maths" data-game-id="pattern-sequence">
+          <span class="game-number">28</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-28-pattern-sequence.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Pattern Sequence</strong><span>Find the missing pattern piece.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="candy-counting">
+          <span class="game-number">29</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-29-candy-counting.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Candy Counting</strong><span>Count the candies and choose.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="flower-counting">
+          <span class="game-number">30</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-30-flower-counting.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Flower Counting</strong><span>Count the bright flowers.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="build-house">
+          <span class="game-number">31</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-31-build-house.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Build a House</strong><span>Build a house with shapes.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths life" data-game-id="shape-rocket">
+          <span class="game-number">32</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-32-shape-rocket.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Shape Rocket</strong><span>Collect the target shape.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="color-splash">
+          <span class="game-number">33</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-33-color-splash.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Color Splash</strong><span>Find objects of the right color.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="rainbow-match">
+          <span class="game-number">34</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-34-rainbow-match.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Rainbow Match</strong><span>Match colors to their buckets.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life sounds" data-game-id="animal-homes">
+          <span class="game-number">35</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-35-animal-homes.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Animal Homes</strong><span>Match animals to their homes.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="dress-character">
+          <span class="game-number">36</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-36-dress-character-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Dress the Character</strong><span>Choose a colorful outfit.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language life" data-game-id="preposition-playground">
+          <span class="game-number">37</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-37-preposition.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Preposition Playground</strong><span>Put objects in the right place.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language life" data-game-id="animal-young-ones">
+          <span class="game-number">38</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-38-young-animals.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Animal Young Ones</strong><span>Match grown-ups to babies.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="body-parts-doctor">
+          <span class="game-number">39</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-39-body-doctor.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Body Parts Doctor</strong><span>Find the body part.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life science" data-game-id="plant-growing-journey">
+          <span class="game-number">40</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-40-plant-journey.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Plant Growing Journey</strong><span>Help a seed grow.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="day-night-explorer">
+          <span class="game-number">41</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-41-day-night.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Day &amp; Night Explorer</strong><span>Choose day and night activities.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life science" data-game-id="seasons-explorer">
+          <span class="game-number">42</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-42-seasons.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Seasons Explorer</strong><span>Explore weather and seasons.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="community-helper-missions">
+          <span class="game-number">43</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-43-helpers.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Community Helper Missions</strong><span>Choose the right helper.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="rhyming-word-challenge">
+          <span class="game-number">44</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-44-rhyming.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Rhyming Word Challenge</strong><span>Find the words that rhyme.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="festival-adventure">
+          <span class="game-number">45</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-45-festival.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Festival Adventure</strong><span>Complete the festive activities.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="family-tree-adventure">
+          <span class="game-number">46</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-46-family-tree.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Family Tree Adventure</strong><span>Build a happy family tree.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="public-places-explorer">
+          <span class="game-number">47</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-47-public-places.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Public Places Explorer</strong><span>Find places in our community.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life maths" data-game-id="pack-school-bag">
+          <span class="game-number">48</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-48-school-bag.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Pack My School Bag</strong><span>Choose what belongs in the bag.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="rooms-at-home">
+          <span class="game-number">49</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-49-rooms-home.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Rooms at Home</strong><span>Discover rooms and their jobs.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="good-habits-challenge">
+          <span class="game-number">50</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-50-good-habits.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Good Habits Challenge</strong><span>Pick healthy, kind habits.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language life" data-game-id="action-words-adventure">
+          <span class="game-number">51</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-51-action-words.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Action Words Adventure</strong><span>Match words to actions.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="sports-day-challenge">
+          <span class="game-number">52</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-52-sports-day.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Sports Day Challenge</strong><span>Choose the right sports gear.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="national-symbols-explorer">
+          <span class="game-number">53</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-53-national-symbols.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>National Symbols Explorer</strong><span>Learn proud national symbols.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="types-of-homes">
+          <span class="game-number">54</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-54-types-homes.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Types of Homes Explorer</strong><span>Explore homes around us.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="transport-traffic-mission">
+          <span class="game-number">55</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-55-transport-traffic-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Transport Traffic Mission</strong><span>Make safe travel choices.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths life" data-game-id="provision-store-shopping">
+          <span class="game-number">56</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-56-provision-store-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Provision Store Shopping</strong><span>Choose items and prices.</span>
+        </button>
+        <button class="game-card" type="button" data-category="stories language" data-game-id="story-sequence-adventure">
+          <span class="game-number">57</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-57-story-sequence-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Story Sequence Adventure</strong><span>Put a little story in order.</span>
+        </button>
+        <button class="game-card" type="button" data-category="stories life" data-game-id="what-happens-next">
+          <span class="game-number">58</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-58-what-next-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>What Happens Next?</strong><span>Choose the next helpful step.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds life" data-game-id="birdwatcher-expedition">
+          <span class="game-number">59</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-59-birdwatcher-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Birdwatcher Expedition</strong><span>Spot the bird in the clue.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science life" data-game-id="nature-world-explorer">
+          <span class="game-number">60</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-60-nature-world-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Nature World Explorer</strong><span>Explore land, water and sky.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life language" data-game-id="classroom-detective">
+          <span class="game-number">61</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-61-classroom-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Classroom Detective</strong><span>Find the useful classroom tool.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science life" data-game-id="ocean-rescue-adventure">
+          <span class="game-number">62</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-62-ocean-rescue-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Ocean Rescue Adventure</strong><span>Help sea friends stay safe.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science" data-game-id="five-senses-adventure">
+          <span class="game-number">63</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-63-five-senses-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Five Senses Adventure</strong><span>Discover how we sense the world.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science" data-game-id="weather-explorer">
+          <span class="game-number">64</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-64-weather.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Weather Explorer</strong><span>Match weather to the right gear.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="day-night-adventure">
+          <span class="game-number">65</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-65-day-night.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Day and Night Adventure</strong><span>Choose a time-of-day activity.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="healthy-junk-food">
+          <span class="game-number">66</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-66-healthy-junk.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Healthy Food vs Junk Food</strong><span>Choose foods that help us grow.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="recycle-and-save">
+          <span class="game-number">67</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-67-recycle.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Recycle and Save</strong><span>Sort things into the right bin.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science" data-game-id="life-cycle-explorer">
+          <span class="game-number">68</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-68-life-cycle.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Life Cycle Explorer</strong><span>Put a life cycle in order.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life science" data-game-id="in-the-garden">
+          <span class="game-number">69</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-69-garden.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>In the Garden</strong><span>Choose what plants need.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="community-helpers-2">
+          <span class="game-number">70</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-70-community-helpers-2.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Helper Workplace Match</strong><span>Match helpers to their workplaces.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="money-math-shop">
+          <span class="game-number">71</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-71-money-shop-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Money Math Shop</strong><span>Count coins for a shop item.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="time-and-clock">
+          <span class="game-number">72</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-72-time-clock.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Time and Clock</strong><span>Read the clock and choose the time.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science" data-game-id="insects-explorer">
+          <span class="game-number">73</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-73-insects.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Insects Explorer</strong><span>Find the tiny garden visitors.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="animal-puzzle">
+          <span class="game-number">74</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-74-animal-puzzle.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Animal Puzzle</strong><span>Choose the missing animal piece.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="cooking-fun">
+          <span class="game-number">75</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-75-cooking.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Cooking Fun</strong><span>Follow a simple recipe.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="art-and-creativity">
+          <span class="game-number">76</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-76-art.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Art and Creativity</strong><span>Choose colors to make art.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds life" data-game-id="music-time">
+          <span class="game-number">77</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-77-music.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Music Time</strong><span>Match instruments to sounds.</span>
+        </button>
+        <button class="game-card" type="button" data-category="maths" data-game-id="shape-sorting">
+          <span class="game-number">78</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-78-shape-sorting.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Shape Sorting</strong><span>Sort shapes by their name.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="maze-adventure-2">
+          <span class="game-number">79</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-79-maze.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Star Maze Journey</strong><span>Collect stars, then reach home.</span>
+        </button>
+        <button class="game-card" type="button" data-category="stories" data-game-id="story-time">
+          <span class="game-number">80</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-80-story-time.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Story Time</strong><span>Put story moments in order.</span>
+        </button>
+        <button class="game-card" type="button" data-category="science" data-game-id="space-explorer">
+          <span class="game-number">81</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-81-space.webp?v=games-64-81-art-v2" alt="" loading="lazy" decoding="async"></span>
+          <strong>Space Explorer</strong><span>Find the objects in space.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="tamil-letter-builder">
+          <span class="game-number">82</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-82-tamil-builder.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Tamil Letter Builder</strong><span>Build Uyir, Mei and Uyirmei letters.</span>
+        </button>
+        <button class="game-card" type="button" data-category="language" data-game-id="english-tamil-vocabulary-quest">
+          <span class="game-number">83</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-83-vocabulary-quest.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>English–Tamil Vocabulary Quest</strong><span>Name pictures in English and Tamil.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="home-objects-detective">
+          <span class="game-number">84</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-84-home-detective.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Home Objects Detective</strong><span>Find objects around the home.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="hospital-tools-mission">
+          <span class="game-number">85</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-85-hospital-tools.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Hospital Tools Mission</strong><span>Learn friendly hospital tools.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="school-supplies-quest">
+          <span class="game-number">86</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-86-school-supplies.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>School Supplies Quest</strong><span>Discover what school tools do.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="domestic-wild-animal-sort">
+          <span class="game-number">87</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-87-animal-sort.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Domestic vs Wild Animal Sort</strong><span>Sort familiar animals into groups.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="color-the-bird">
+          <span class="game-number">88</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-88-color-bird.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Color the Bird</strong><span>Paint each part of a bright bird.</span>
+        </button>
+        <button class="game-card" type="button" data-category="sounds" data-game-id="vehicle-sound-match">
+          <span class="game-number">89</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-89-vehicle-sounds-v2.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Vehicle Sound Match</strong><span>Listen and identify each vehicle.</span>
+        </button>
+        <button class="game-card" type="button" data-category="life" data-game-id="fruit-basket-sort">
+          <span class="game-number">90</span>
+          <span class="game-art new-art-scene reference-scene" aria-hidden="true"><img class="reference-card-image" src="assets/launcher-card-90-fruit-sort.webp" alt="" loading="lazy" decoding="async"></span>
+          <strong>Fruit Basket Sort</strong><span>Sort fruits by their clues.</span>
+        </button>
+      </div>
+      <nav class="category-tabs launcher-bottom-nav" aria-label="Game categories">
+        <button class="category-tab is-active nav-all" type="button" data-filter-category="all"><span aria-hidden="true">▦</span><strong>All Games</strong></button>
+        <button class="category-tab nav-language" type="button" data-filter-category="language"><span aria-hidden="true">A</span><strong>Language</strong></button>
+        <button class="category-tab nav-maths" type="button" data-filter-category="maths"><span aria-hidden="true">123</span><strong>Maths</strong></button>
+        <button class="category-tab nav-life" type="button" data-filter-category="life"><span aria-hidden="true">♥</span><strong>Life Skills</strong></button>
+        <button class="category-tab nav-stories" type="button" data-filter-category="stories"><span aria-hidden="true">▯</span><strong>Stories</strong></button>
+        <button class="category-tab nav-sounds" type="button" data-filter-category="sounds"><span aria-hidden="true">♪</span><strong>Sounds</strong></button>
+      </nav>
+    </div>
+  </section>
+
+  <section class="launcher-settings-modal" id="launcherSettingsModal" aria-label="Settings" role="dialog" aria-modal="true">
+    <div class="launcher-settings-card">
+      <label class="launcher-settings-close" for="launcherSettingsOpen" role="button" tabindex="0" data-settings-close aria-label="Close settings">×</label>
+      <h2>Settings</h2>
+      <div class="launcher-settings-row">
+        <span class="launcher-settings-symbol" aria-hidden="true">♫</span>
+        <span><strong>Sound &amp; Music</strong><small>Game sounds and music</small></span>
+          <input class="launcher-setting-toggle" id="launcherNativeSoundToggle" type="checkbox" checked aria-label="Sound and music" onchange="localStorage.setItem('match-word-music-enabled', String(this.checked))">
+      </div>
+      <label class="launcher-settings-done" for="launcherSettingsOpen" role="button" tabindex="0" data-settings-close>Done</label>
+    </div>
+  </section>
+
+  <main class="game" aria-label="Kids farming drag and drop game">
+    <header class="hud">
+      <button class="game-home-button" id="gameHomeButton" type="button" aria-label="Back to game selection">&#8592;</button>
+      <button class="pause-button" id="pauseButton" type="button" aria-label="Pause game" aria-pressed="false">Pause</button>
+      <div class="hud-card">
+        <span>Score</span>
+        <strong id="score">0</strong>
+      </div>
+      <div class="hud-card">
+        <span>Level</span>
+        <strong id="level">1</strong>
+      </div>
+      <div class="hud-card">
+        <span>Placed</span>
+        <strong id="placed">0 / 6</strong>
+      </div>
+      <button class="sound-button" id="soundButton" type="button" aria-label="Play game sounds">
+        <span class="sound-icon" aria-hidden="true"></span>
+      </button>
+    </header>
+
+    <section class="farm" id="farm" aria-label="Farm field">
+      <div class="sky-layer" aria-hidden="true">
+        <span class="cloud cloud-one"></span>
+        <span class="cloud cloud-two"></span>
+        <span class="cloud cloud-three"></span>
+      </div>
+
+      <div class="parallax back" aria-hidden="true">
+        <span class="decor decor-tree"></span>
+        <span class="decor decor-fence"></span>
+      </div>
+
+      <div class="instruction" id="instruction">Match the fruits</div>
+
+      <div class="horse-character" role="button" tabindex="0" aria-label="Tap the farm helper">
+        <img class="horse farm-helper" src="assets/farm-helper.png" alt="" />
+        <span class="horse-bubble" aria-hidden="true">Good!</span>
+      </div>
+
+      <div class="targets" id="targets" aria-label="Planting rows"></div>
+
+      <div class="spark-layer" id="sparkLayer" aria-hidden="true"></div>
+    </section>
+
+    <section class="tray" id="fruitTray" aria-label="Item choices"></section>
+
+    <footer class="footer">
+      <button class="done-button" id="doneButton" type="button">Done</button>
+    </footer>
+
+    <section class="well-done" id="wellDone" hidden>
+      <div class="well-card">
+        <h1 id="wellTitle">Great Job!</h1>
+        <p id="wellText">You matched every item in the correct spot.</p>
+        <div class="result-grid" aria-label="Result summary">
+          <div class="result-tile result-score">
+            <span>Score</span>
+            <strong id="resultScore">0</strong>
+          </div>
+          <div class="result-tile result-correct">
+            <span>Correct</span>
+            <strong id="resultCorrect">0</strong>
+          </div>
+          <div class="result-tile result-wrong">
+            <span>Wrong</span>
+            <strong id="resultWrong">0</strong>
+          </div>
+        </div>
+        <button id="nextLevel" type="button">Next Level</button>
+      </div>
+    </section>
+
+    <section class="pause-screen" id="pauseScreen" hidden aria-label="Game paused">
+      <div class="pause-card">
+        <h2>Paused</h2>
+        <button id="resumeButton" type="button">Resume</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game-configs.js"></script>
+  <script src="category-packs.js?v=eligible-heavy-assets-20261204-v1"></script>
+  <script src="game-loader.js"></script>
+  <script src="games/game-backgrounds.js?v=game01-06-ai-backgrounds-20261127-v3"></script>
+  <script src="background-music.js?v=global-kids-theme-20261127-v1"></script>
+  <script src="interaction-sounds.js?v=distinct-answer-feedback-20261201-v1"></script>
+  <script src="script.js?v=professional-pause-icons-20261207-v19"></script>
+  <script src="launcher-settings.js?v=global-kids-theme-20261127-v3"></script>
+  <script src="games/game-data.js?v=games61-75-logic-review-20261204-v23"></script>
+  <script src="games/game-data-82-90.js?v=eligible-heavy-assets-20261204-v5"></script>
+  <script src="games/play-learn-games.js?v=professional-pause-icons-20261207-v50"></script>
+  <script>
+    (() => {
+      const state = { supported:"serviceWorker" in navigator, registered:false, offlineReady:false };
+      window.PLPWA = state;
+      if (!state.supported || !/^https?:$/.test(location.protocol)) return;
+      window.addEventListener("load", async () => {
+        try {
+          const registration = await navigator.serviceWorker.register("./service-worker.js?v=offline-pwa-20261204-v12", { scope:"./" });
+          state.registered = true;
+          const ready = await navigator.serviceWorker.ready;
+          state.offlineReady = Boolean(ready.active);
+          window.dispatchEvent(new CustomEvent("playlearnofflineready", { detail:{ ...state } }));
+        } catch (error) {
+          state.error = String(error?.message || error);
+        }
+      }, { once:true });
+    })();
+  </script>
+</body>
+</html>

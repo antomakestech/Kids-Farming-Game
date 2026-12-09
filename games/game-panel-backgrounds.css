@@ -1,0 +1,86 @@
+/* AI-created, mechanic-specific gameplay panel artwork.
+   Scoped to Games 02–07 and 09–90; Game 08 is explicitly excluded. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-board {
+  background-color:#f8fcff!important;
+  background-image:
+    linear-gradient(180deg,rgba(255,255,255,.14),rgba(255,255,255,.06)),
+    var(--game-panel-image)!important;
+  background-repeat:no-repeat,no-repeat!important;
+  background-position:center,center!important;
+  background-size:100% 100%,cover!important;
+  background-attachment:scroll,scroll!important;
+  transition:none!important;
+  will-change:auto!important;
+}
+
+/* Keep the decoded artwork anchored while cards flip, feedback changes, or an
+   inner activity becomes scrollable. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-board {
+  background-origin:border-box,border-box!important;
+  background-clip:border-box,border-box!important;
+}
+
+/* Event feedback is visually rendered as an absolute bubble inside the board.
+   Keep its external live-region slot in normal flow so clicking an answer
+   cannot add/remove 35px from the board and recrop the background artwork. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-feedback.is-event-copy {
+  position:relative!important;
+  inset:auto!important;
+  flex:0 0 38px!important;
+  width:min(720px,92%)!important;
+  height:38px!important;
+  min-height:38px!important;
+  margin:8px auto 0!important;
+  padding:0!important;
+  opacity:0!important;
+  overflow:hidden!important;
+  clip:auto!important;
+  clip-path:none!important;
+  white-space:nowrap!important;
+  border:0!important;
+  box-shadow:none!important;
+  pointer-events:none!important;
+}
+
+@media(max-width:600px) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-feedback.is-event-copy {
+    flex-basis:35px!important;
+    height:35px!important;
+    min-height:35px!important;
+  }
+}
+
+/* Keep all real gameplay content above the decorative artwork. */
+.pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-board > * {
+  position:relative;
+  z-index:1;
+}
+
+/* Game 01 has a dedicated component; use the matching light language scene
+   only inside its functional picture card. */
+body.word-mode .word-experience:not(.word-home-active) .word-question-card {
+  background-color:#f8fcff!important;
+  background-image:
+    linear-gradient(180deg,rgba(255,255,255,.12),rgba(255,255,255,.04)),
+    url("../assets/game-card-backgrounds/letter-sky.png")!important;
+  background-repeat:no-repeat,no-repeat!important;
+  background-position:center,center!important;
+  background-size:100% 100%,cover!important;
+}
+
+@media(max-width:768px) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-board {
+    background-position:center,center!important;
+    background-size:100% 100%,auto 100%!important;
+  }
+  body.word-mode .word-experience:not(.word-home-active) .word-question-card {
+    background-size:100% 100%,auto 100%!important;
+  }
+}
+
+@media(prefers-reduced-data:reduce) {
+  .pl-game-shell-polished:not([data-game-number="08"])[data-screen="gameplay"] .pl-board,
+  body.word-mode .word-experience:not(.word-home-active) .word-question-card {
+    background-image:linear-gradient(145deg,#f7fdff,#fff9e9)!important;
+  }
+}

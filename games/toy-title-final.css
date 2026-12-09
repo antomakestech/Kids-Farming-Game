@@ -1,0 +1,681 @@
+/* Final dynamic glossy 3D toy typography.
+   Scoped to Game 01 and Games 02–07 / 09–90. Game 08 is not targeted. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  flex-wrap:nowrap!important;
+  gap:.035em!important;
+  overflow:visible!important;
+  background:none!important;
+  -webkit-text-fill-color:initial!important;
+  font-family:"Arial Rounded MT Bold","Trebuchet MS",Arial,sans-serif!important;
+  font-size:clamp(25px,2.35vw,33px)!important;
+  font-weight:900!important;
+  line-height:.98!important;
+  letter-spacing:-.025em!important;
+  text-shadow:none!important;
+  isolation:isolate!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title,
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand
+) .pl-title-letter {
+  --toy-highlight:#ffb1bd;
+  --toy-light:#ff637b;
+  --toy-main:#ee2447;
+  --toy-deep:#a8082a;
+  --toy-rim:#78051d;
+  position:relative!important;
+  z-index:1!important;
+  display:inline-block!important;
+  flex:0 0 auto!important;
+  color:var(--toy-main)!important;
+  background:
+    radial-gradient(ellipse at 31% 15%,#fff 0 5%,rgba(255,255,255,.82) 6% 9%,transparent 11%),
+    linear-gradient(165deg,var(--toy-highlight) 0 9%,var(--toy-light) 15%,var(--toy-main) 51%,var(--toy-deep) 86%,var(--toy-rim) 100%)!important;
+  background-clip:text!important;
+  -webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  -webkit-text-stroke:1px color-mix(in srgb,var(--toy-rim),#fff 14%)!important;
+  paint-order:stroke fill!important;
+  filter:drop-shadow(0 1px 0 rgba(255,255,255,.58)) drop-shadow(0 3px 0 var(--toy-deep)) drop-shadow(0 5px 0 var(--toy-rim)) drop-shadow(0 8px 5px rgba(0,28,61,.34))!important;
+  transform:translateZ(0) scaleX(1.075) scaleY(1.04)!important;
+  transform-origin:center 68%!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title,
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand
+) .pl-title-letter::before {
+  content:attr(data-letter)!important;
+  position:absolute!important;
+  z-index:-1!important;
+  inset:0!important;
+  color:var(--toy-deep)!important;
+  background:none!important;
+  -webkit-text-fill-color:var(--toy-deep)!important;
+  -webkit-text-stroke:2px var(--toy-rim)!important;
+  transform:translateY(4px) scaleX(1.035) scaleY(1.01)!important;
+  opacity:1!important;
+}
+
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title,
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand
+) .pl-title-letter::after {
+  content:attr(data-letter)!important;
+  position:absolute!important;
+  z-index:2!important;
+  inset:0!important;
+  pointer-events:none!important;
+  color:transparent!important;
+  background:linear-gradient(180deg,#fff 0 7%,rgba(255,255,255,.62) 11%,rgba(255,255,255,.18) 25%,transparent 35%)!important;
+  background-clip:text!important;
+  -webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  -webkit-text-stroke:0 transparent!important;
+  transform:translateY(-1px)!important;
+  opacity:.9!important;
+}
+
+/* Reference order: red A-style, blue B-style, yellow C-style, then toy colours. */
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 2) {
+  --toy-highlight:#a9eaff;--toy-light:#43c8ff;--toy-main:#078ee8;--toy-deep:#0455ae;--toy-rim:#053679;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 3) {
+  --toy-highlight:#fffca4;--toy-light:#ffe54c;--toy-main:#ffc20c;--toy-deep:#df7e00;--toy-rim:#9f4a00;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 4) {
+  --toy-highlight:#c2ff9c;--toy-light:#68e94d;--toy-main:#25bd3e;--toy-deep:#087b2a;--toy-rim:#04551d;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 5) {
+  --toy-highlight:#ffe1a3;--toy-light:#ffad38;--toy-main:#f4770f;--toy-deep:#b84005;--toy-rim:#792500;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 6) {
+  --toy-highlight:#e7b8ff;--toy-light:#bd65f4;--toy-main:#8732d8;--toy-deep:#5316a4;--toy-rim:#340b70;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n + 7) {
+  --toy-highlight:#b9fbff;--toy-light:#57e8ee;--toy-main:#13bfc9;--toy-deep:#057a91;--toy-rim:#034e63;
+}
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-letter:nth-child(8n) {
+  --toy-highlight:#ffc0e3;--toy-light:#ff72ba;--toy-main:#ed3490;--toy-deep:#a90b5d;--toy-rim:#72053d;
+}
+
+:is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-balloon-title,body.word-mode .word-experience .pl-balloon-title) .pl-title-space {
+  display:inline-block!important;
+  flex:0 0 .3em!important;
+  width:.3em!important;
+  min-width:.3em!important;
+  overflow:hidden!important;
+  -webkit-text-fill-color:transparent!important;
+}
+
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+body.word-mode .word-experience .word-top-title { overflow:visible!important; }
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title { font-size:clamp(18px,1.85vw,26px)!important; }
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title { font-size:clamp(15px,1.48vw,21px)!important; }
+
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  gap:.055em!important;
+  font:900 clamp(13px,1.08vw,17px)/1.25 "Arial Rounded MT Bold","Trebuchet MS",Arial,sans-serif!important;
+  letter-spacing:-.015em!important;
+  text-shadow:none!important;
+  overflow:visible!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter {
+  -webkit-text-stroke:.6px color-mix(in srgb,var(--toy-rim),#fff 18%)!important;
+  filter:drop-shadow(0 1px 0 var(--toy-deep)) drop-shadow(0 2px 0 var(--toy-rim)) drop-shadow(0 4px 3px rgba(0,28,61,.32))!important;
+  transform:translateZ(0) scaleX(1.06) scaleY(1.025)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter::before,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter::before {
+  -webkit-text-stroke:1px var(--toy-rim)!important;
+  transform:translateY(2px) scaleX(1.025)!important;
+}
+
+@media(max-width:600px) {
+  :is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,body.word-mode .word-experience .word-top-title .pl-balloon-title) {
+    gap:.025em!important;
+    font-size:clamp(17px,4.65vw,21px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title { font-size:clamp(12.5px,3.35vw,15.5px)!important; }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title { font-size:clamp(10px,2.8vw,13px)!important; }
+  :is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,body.word-mode .word-experience .word-top-title .pl-balloon-title) .pl-title-letter {
+    -webkit-text-stroke:.65px color-mix(in srgb,var(--toy-rim),#fff 14%)!important;
+    filter:drop-shadow(0 1px 0 var(--toy-deep)) drop-shadow(0 2.5px 0 var(--toy-rim)) drop-shadow(0 4px 3px rgba(0,28,61,.3))!important;
+  }
+  :is(.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,body.word-mode .word-experience .word-top-title .pl-balloon-title) .pl-title-letter::before {
+    -webkit-text-stroke:1px var(--toy-rim)!important;
+    transform:translateY(2.5px) scaleX(1.025)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand { font-size:clamp(10px,2.85vw,13px)!important; }
+}
+
+/* Final shared branding layout: one centred brand line immediately below the
+   title capsule. These selectors deliberately exclude Game 08. */
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-top {
+  position:relative!important;
+  z-index:2!important;
+  width:100%!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand {
+  position:relative!important;
+  inset:auto!important;
+  z-index:1!important;
+  width:max-content!important;
+  max-width:calc(100% - 24px)!important;
+  margin:clamp(6px,.75vw,9px) auto clamp(3px,.45vw,6px)!important;
+  padding:0!important;
+  border:0!important;
+  background:none!important;
+  box-shadow:none!important;
+  text-align:center!important;
+  white-space:nowrap!important;
+  transform:none!important;
+  pointer-events:none!important;
+}
+
+/* Game 01 uses its own header DOM; mirror the same title/brand rows. */
+body.word-mode .word-experience .word-top-controls {
+  display:grid!important;
+  grid-template-columns:clamp(50px,5vw,64px) minmax(0,1fr) clamp(50px,5vw,64px)!important;
+  grid-template-rows:auto auto!important;
+  align-items:center!important;
+  justify-content:stretch!important;
+  gap:0 clamp(9px,1.6vw,18px)!important;
+}
+body.word-mode .word-experience .word-home-control {
+  grid-column:1!important;
+  grid-row:1!important;
+}
+body.word-mode .word-experience .word-top-title {
+  grid-column:2!important;
+  grid-row:1!important;
+  justify-self:stretch!important;
+  min-width:0!important;
+}
+body.word-mode .word-experience .word-sound-control {
+  grid-column:3!important;
+  grid-row:1!important;
+}
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+  position:relative!important;
+  inset:auto!important;
+  z-index:1!important;
+  grid-column:2!important;
+  grid-row:2!important;
+  justify-self:center!important;
+  align-self:start!important;
+  width:max-content!important;
+  max-width:100%!important;
+  margin:clamp(6px,.75vw,9px) auto 0!important;
+  padding:0!important;
+  border:0!important;
+  background:none!important;
+  box-shadow:none!important;
+  text-align:center!important;
+  white-space:nowrap!important;
+  transform:none!important;
+  pointer-events:none!important;
+}
+
+@media(max-width:768px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand {
+    margin-top:6px!important;
+    margin-bottom:3px!important;
+  }
+  body.word-mode .word-experience .word-top-controls {
+    grid-template-columns:48px minmax(0,1fr) 48px!important;
+    gap:0 6px!important;
+  }
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+    margin-top:6px!important;
+  }
+}
+
+@media(max-width:380px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+    font-size:clamp(9px,2.75vw,11px)!important;
+    gap:.04em!important;
+  }
+}
+
+/* Non-neon chunky toy title: Cooper Black supplies naturally rounded, heavy
+   glyphs. A dark same-colour bevel replaces the former bright outline/glow. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  font-family:"Cooper Black","Arial Black","Arial Rounded MT Bold",sans-serif!important;
+  font-weight:900!important;
+  font-style:normal!important;
+  font-synthesis:none!important;
+  letter-spacing:.01em!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter {
+  color:var(--toy-main)!important;
+  background:
+    linear-gradient(
+      180deg,
+      color-mix(in srgb,var(--toy-light),#fff 30%) 0 12%,
+      var(--toy-light) 24%,
+      var(--toy-main) 55%,
+      var(--toy-deep) 83%,
+      var(--toy-rim) 100%
+    )!important;
+  background-clip:text!important;
+  -webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  -webkit-text-stroke:1.15px var(--toy-rim)!important;
+  paint-order:stroke fill!important;
+  text-shadow:none!important;
+  filter:
+    drop-shadow(0 1px 0 color-mix(in srgb,var(--toy-light),#fff 22%))
+    drop-shadow(0 2px 0 var(--toy-deep))
+    drop-shadow(0 4px 0 var(--toy-rim))
+    drop-shadow(0 6px 3px rgba(20,38,58,.32))!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::before,
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::after {
+  content:none!important;
+  display:none!important;
+}
+
+/* Balanced capsule proportions: shorter across the screen, slightly taller,
+   with a larger title. Controls retain their existing outer columns. */
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+body.word-mode .word-experience .word-top-title {
+  justify-self:center!important;
+  align-self:center!important;
+  width:min(100%,clamp(430px,46vw,650px))!important;
+  max-width:100%!important;
+  min-height:clamp(62px,6.3vw,72px)!important;
+  padding:8px clamp(16px,2vw,28px) 11px!important;
+  box-sizing:border-box!important;
+  border-radius:999px!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  font-size:clamp(32px,3vw,42px)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+  font-size:clamp(23px,2.25vw,31px)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+  font-size:clamp(17px,1.65vw,23px)!important;
+}
+
+@media(max-width:768px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+  body.word-mode .word-experience .word-top-title {
+    width:100%!important;
+    min-height:56px!important;
+    padding:6px 10px 9px!important;
+  }
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size:clamp(22px,5.8vw,27px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(16px,4.15vw,20px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(12px,3vw,15px)!important;
+  }
+}
+
+@media(max-width:380px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+  body.word-mode .word-experience .word-top-title {
+    min-height:52px!important;
+    padding-inline:7px!important;
+  }
+}
+
+/* Review pass (Games 01-07 and 09-90): long titles must remain fully readable.
+   This is deliberately scoped away from Game 08. */
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title {
+  overflow:visible!important;
+  text-overflow:clip!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+  font-size:clamp(19px,1.9vw,26px)!important;
+  gap:0!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+  font-size:clamp(14px,1.42vw,19px)!important;
+  gap:0!important;
+}
+@media(max-width:768px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(13px,3.55vw,17px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(10px,2.55vw,13px)!important;
+  }
+}
+
+/* Final prominence pass — larger, chunky plastic-toy lettering without any
+   glyph stretching or duplicate-letter overlays. Game 08 remains excluded. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  font-size:clamp(29px,2.7vw,38px)!important;
+  line-height:1.04!important;
+  gap:.025em!important;
+  white-space:nowrap!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter {
+  transform:none!important;
+  font-stretch:normal!important;
+  -webkit-text-stroke:1.05px color-mix(in srgb,var(--toy-rim),#fff 48%)!important;
+  paint-order:stroke fill!important;
+  filter:
+    drop-shadow(0 1px 0 rgba(255,255,255,.72))
+    drop-shadow(0 2px 0 var(--toy-deep))
+    drop-shadow(0 4px 0 var(--toy-rim))
+    drop-shadow(0 6px 4px rgba(0,30,65,.38))!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+  font-size:clamp(22px,2.15vw,31px)!important;
+  gap:.012em!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+  font-size:clamp(17px,1.7vw,24px)!important;
+  gap:0!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+  font-size:clamp(15px,1.25vw,19px)!important;
+  gap:.045em!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter {
+  -webkit-text-stroke:.65px color-mix(in srgb,var(--toy-rim),#fff 44%)!important;
+  filter:
+    drop-shadow(0 1px 0 rgba(255,255,255,.66))
+    drop-shadow(0 2px 0 var(--toy-deep))
+    drop-shadow(0 3px 2px rgba(0,30,65,.32))!important;
+}
+
+@media(max-width:768px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size:clamp(21px,5.4vw,25px)!important;
+    gap:.012em!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(16px,4.05vw,20px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(12.5px,3.1vw,16px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+    font-size:clamp(13px,3.35vw,15px)!important;
+  }
+}
+
+@media(max-width:380px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size:clamp(20px,5.15vw,22px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(14.5px,3.75vw,17px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(11px,2.8vw,13.5px)!important;
+  }
+}
+
+/* Readability correction: keep the toy colour and gloss, but remove the
+   stretched duplicate glyphs that compressed and distorted long titles. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  display:flex!important;
+  flex-flow:row nowrap!important;
+  align-items:center!important;
+  justify-content:center!important;
+  width:100%!important;
+  min-width:0!important;
+  max-width:100%!important;
+  gap:.025em!important;
+  white-space:nowrap!important;
+  overflow:visible!important;
+  font-family:"Arial Rounded MT Bold","Trebuchet MS",Arial,sans-serif!important;
+  font-size:clamp(23px,2.25vw,32px)!important;
+  font-weight:900!important;
+  font-stretch:normal!important;
+  line-height:1.12!important;
+  letter-spacing:0!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter {
+  position:relative!important;
+  display:inline-block!important;
+  flex:0 0 auto!important;
+  width:auto!important;
+  height:auto!important;
+  margin:0!important;
+  padding:0!important;
+  transform:none!important;
+  rotate:none!important;
+  scale:none!important;
+  font:inherit!important;
+  line-height:inherit!important;
+  letter-spacing:inherit!important;
+  -webkit-text-stroke:.7px rgba(255,255,255,.9)!important;
+  filter:drop-shadow(0 2px 0 var(--toy-deep)) drop-shadow(0 3px 0 var(--toy-rim)) drop-shadow(0 5px 3px rgba(0,35,70,.32))!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::before,
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::after {
+  content:none!important;
+  display:none!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+  font-size:clamp(17px,1.72vw,25px)!important;
+  gap:.012em!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+  font-size:clamp(13px,1.34vw,19px)!important;
+  gap:0!important;
+}
+
+/* Branding remains colourful and glossy, but uses natural letter proportions. */
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+  white-space:nowrap!important;
+  font-family:"Arial Rounded MT Bold","Trebuchet MS",Arial,sans-serif!important;
+  font-size:clamp(13px,1.05vw,16px)!important;
+  font-weight:900!important;
+  line-height:1.25!important;
+  letter-spacing:0!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter {
+  width:auto!important;
+  height:auto!important;
+  margin:0!important;
+  padding:0!important;
+  transform:none!important;
+  rotate:none!important;
+  scale:none!important;
+  font:inherit!important;
+  line-height:inherit!important;
+  -webkit-text-stroke:.45px rgba(255,255,255,.9)!important;
+  filter:drop-shadow(0 1px 0 var(--toy-deep)) drop-shadow(0 2px 0 var(--toy-rim)) drop-shadow(0 3px 2px rgba(0,35,70,.28))!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter::before,
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand .pl-title-letter::after,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter::before,
+body.word-mode .word-experience .word-top-brand.pl-balloon-brand .pl-title-letter::after {
+  content:none!important;
+  display:none!important;
+}
+
+@media(max-width:768px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size:clamp(17px,4.55vw,21px)!important;
+    gap:.01em!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(12.5px,3.25vw,16px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(9.5px,2.45vw,12px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-brand.pl-balloon-brand,
+  body.word-mode .word-experience .word-top-brand.pl-balloon-brand {
+    font-size:clamp(11px,2.85vw,13px)!important;
+  }
+}
+
+@media(max-width:380px) {
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) {
+    font-size:clamp(16px,4.3vw,18px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+    font-size:clamp(11px,3vw,13px)!important;
+  }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+    font-size:clamp(8.5px,2.25vw,10px)!important;
+  }
+}
+
+/* Absolute final cascade winner: chunky plastic letters, never neon. */
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  font-family:"Cooper Black","Arial Black","Arial Rounded MT Bold",sans-serif!important;
+  font-weight:900!important;
+  font-style:normal!important;
+  font-synthesis:none!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter {
+  color:var(--toy-main)!important;
+  background:linear-gradient(180deg,color-mix(in srgb,var(--toy-light),#fff 25%) 0 12%,var(--toy-light) 24%,var(--toy-main) 56%,var(--toy-deep) 84%,var(--toy-rim) 100%)!important;
+  background-clip:text!important;
+  -webkit-background-clip:text!important;
+  -webkit-text-fill-color:transparent!important;
+  -webkit-text-stroke:1.2px var(--toy-rim)!important;
+  paint-order:stroke fill!important;
+  text-shadow:none!important;
+  filter:drop-shadow(0 1px 0 var(--toy-light)) drop-shadow(0 2px 0 var(--toy-deep)) drop-shadow(0 4px 0 var(--toy-rim)) drop-shadow(0 6px 3px rgba(20,38,58,.32))!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::before,
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) .pl-title-letter::after {
+  content:none!important;
+  display:none!important;
+}
+
+/* Absolute final capsule sizing. */
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+body.word-mode .word-experience .word-top-title {
+  justify-self:center!important;
+  align-self:center!important;
+  width:min(100%,clamp(430px,46vw,650px))!important;
+  max-width:100%!important;
+  min-height:clamp(62px,6.3vw,72px)!important;
+  padding:8px clamp(16px,2vw,28px) 11px!important;
+  box-sizing:border-box!important;
+  border-radius:999px!important;
+}
+:is(
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+  body.word-mode .word-experience .word-top-title .pl-balloon-title
+) {
+  font-size:clamp(32px,3vw,42px)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title {
+  font-size:clamp(23px,2.25vw,31px)!important;
+}
+.pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title {
+  font-size:clamp(17px,1.65vw,23px)!important;
+}
+@media(max-width:768px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+  body.word-mode .word-experience .word-top-title {
+    width:100%!important;
+    min-height:56px!important;
+    padding:6px 10px 9px!important;
+  }
+  :is(
+    .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title .pl-balloon-title,
+    body.word-mode .word-experience .word-top-title .pl-balloon-title
+  ) { font-size:clamp(22px,5.8vw,27px)!important; }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-long-title { font-size:clamp(16px,4.15vw,20px)!important; }
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title b.pl-balloon-title.is-very-long-title { font-size:clamp(12px,3vw,15px)!important; }
+}
+@media(max-width:380px) {
+  .pl-game-shell-polished:not([data-game-number="08"]) .pl-hud-title,
+  body.word-mode .word-experience .word-top-title {
+    min-height:52px!important;
+    padding-inline:7px!important;
+  }
+}
